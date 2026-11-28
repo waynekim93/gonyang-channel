@@ -547,5 +547,62 @@
    "pixabay-img:10020537",
    "pixabay-img:10551877"
   ]
+ },
+ {
+  "date": "2026-11-28T23:14+09:00",
+  "slot": "evening",
+  "category": "care",
+  "topic": "고양이가 츄르나 간식을 먹을 때 눈을 찡긋거리며 먹는 반전 이유",
+  "title": "고양이가 간식 먹을 때 눈을 찡긋하는 진짜 이유",
+  "file": "20261128_2314_evening_고양이가_간식_먹을_때_눈을_찡긋하는_진짜_이유.mp4",
+  "video_id": "Y-vklAOJx6k",
+  "cta": "comment",
+  "publish_at": "2026-11-29T18:00:00+09:00",
+  "clips": [
+   "pixabay:65282",
+   "pixabay:116648",
+   "pixabay:130142",
+   "pixabay:95536",
+   "pixabay:72306"
+  ]
+ },
+ {
+  "date": "2026-11-28T23:30+09:00",
+  "slot": "night",
+  "category": "health",
+  "topic": "사료를 먹고 투명한 토를 자주 하는 고양이, 단순 헤어볼이 아닐 수 있는 반전 이유",
+  "title": "고양이 투명한 토 자주 하는 진짜 이유",
+  "file": "20261128_2330_night_고양이_투명한_토_자주_하는_진짜_이유.mp4",
+  "video_id": "6jLhkJUBouI",
+  "cta": "none",
+  "publish_at": "2026-11-29T20:00:00+09:00",
+  "clips": [
+   "pixabay:386036",
+   "pixabay:131163",
+   "pixabay:161726",
+   "pixabay:1297",
+   "pixabay:224402",
+   "pixabay:210523"
+  ]
+ },
+ {
+  "date": "2026-11-28T23:45+09:00",
+  "slot": "late",
+  "category": "jipsa",
+  "topic": "집사가 샤워하고 나오면 고양이가 다가와 미친 듯이 핥아주는 의외의 반전 속마음",
+  "title": "고양이가 샤워 후 집사를 핥는 이유",
+  "file": "20261128_2345_late_고양이가_샤워_후_집사를_핥는_이유.mp4",
+  "video_id": "Kcv0TPP1tk4",
+  "cta": "comment",
+  "publish_at": "2026-11-29T22:00:00+09:00",
+  "clips": [
+   "pixabay:377599",
+   "pixabay:243060",
+   "pixabay:48406",
+   "pixabay:48578",
+   "pixabay:85466",
+   "pixabay:39012",
+   "pixabay:210524"
+  ]
  }
 ]
