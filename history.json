@@ -623,5 +623,63 @@
    "pixabay:143654",
    "pixabay:236681"
   ]
+ },
+ {
+  "date": "2026-11-29T23:17+09:00",
+  "slot": "evening",
+  "category": "health",
+  "topic": "고양이 화장실 모래를 한참 파기만 하고 그냥 나오는 의외의 반전 이유",
+  "title": "고양이 화장실 모래를 파기만 하는 이유",
+  "file": "20261129_2317_evening_고양이_화장실_모래를_파기만_하는_이유.mp4",
+  "video_id": "DrU3d9g0gxI",
+  "cta": "comment",
+  "publish_at": "2026-11-30T18:00:00+09:00",
+  "clips": [
+   "pixabay:278205",
+   "pixabay:307208",
+   "pixabay:165868",
+   "pixabay:65540",
+   "pixabay:65437",
+   "pixabay:27739"
+  ]
+ },
+ {
+  "date": "2026-11-29T23:29+09:00",
+  "slot": "night",
+  "category": "jipsa",
+  "topic": "집사가 이름을 부르면 못 들은 척 꼬리만 톡톡 흔드는 고양이의 의외의 반전 속마음",
+  "title": "고양이 이름 부를 때 꼬리만 흔드는 이유",
+  "file": "20261129_2329_night_고양이_이름_부를_때_꼬리만_흔드는_이유.mp4",
+  "video_id": "UilMjC7v60k",
+  "cta": "subscribe",
+  "publish_at": "2026-11-30T20:00:00+09:00",
+  "clips": [
+   "pixabay:11281",
+   "pixabay:217857",
+   "pixabay:167489",
+   "pixabay:223347",
+   "pixabay:366207",
+   "pixabay:338041",
+   "pixabay:160708"
+  ]
+ },
+ {
+  "date": "2026-11-29T23:46+09:00",
+  "slot": "late",
+  "category": "behavior",
+  "topic": "고양이가 꾹꾹이를 하면서 이불을 입에 물고 쪽쪽 빠는 의외의 반전 이유",
+  "title": "고양이 이불 꾹꾹이 쪽쪽 빠는 진짜 이유",
+  "file": "20261129_2346_late_고양이_이불_꾹꾹이_쪽쪽_빠는_진짜_이유.mp4",
+  "video_id": "lJSN-mUfogY",
+  "cta": "debate",
+  "publish_at": "2026-11-30T22:00:00+09:00",
+  "clips": [
+   "pixabay:90193",
+   "pixabay:379432",
+   "pixabay:65122",
+   "pixabay:2911",
+   "pixabay:205450",
+   "pixabay:247534"
+  ]
  }
 ]
