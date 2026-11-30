@@ -141,7 +141,7 @@ def _cat_extras(query: str, extras: list[str]) -> list[str]:
     for t in random.sample(CAT_TYPES, 3):
         more.append(f"{t} {action1}".strip())  # 같은 행동, 다른 고양이 (예: "black cat sleeping")
     # 여러 나라 말(중국어·일본어·스페인어·프랑스어 …)로도 검색 — 같은 고양이도 나라마다 태그가 달라 전혀 다른 영상이 나옴 (11/30 요청)
-    more += [q for q, _ in random.sample(CAT_MULTI, 3)]
+    more += [q for q, _ in random.sample(CAT_MULTI, 2)]  # Pixabay 키 분당 100회를 다른 채널과 공유 — 장면당 검색 수 억제
     more.append(random.choice([g for g in CAT_GENERIC if re.search("[가-힣]", g)]))  # 한국어 일반 검색어 하나
     # 가끔은 애니메이션·일러스트 스타일 고양이도 후보에 (사용자 11/22 요청) — 한 영상에 ANIM_MAX 장면까지
     if ANIM_USED[0] < ANIM_MAX and random.random() < 0.45:
@@ -335,9 +335,12 @@ def _pixabay_pick(tries: list[tuple[str, bool]], used, min_sec, key, context: st
         if pool:
             idx, alt = _judge(pool, " / ".join(queries), context)
             judged += 1
-            if idx is None:
-                return _take(pool[0], used)
-            if idx >= 0:
+            if idx is None:  # 판단 실패(Gemini 한도 등) — 다국어 결과에 다른 동물이 섞였을 수 있어 고양이 태그 있는 것만
+                c = _first_cat(pool)
+                if c:
+                    return _take(c, used)
+                pool = []
+            if pool and idx >= 0:
                 print(f"    ✔ 검색어 {len(queries)}개({' / '.join(queries)}) 후보 {len(pool)}개 중 선택")
                 return _take(pool[idx], used)
             print(f"    ✘ 섞은 후보 {len(pool)}개 모두 내용과 안 맞음" + (f" → '{alt}' 로 다시" if alt else ""))
@@ -362,8 +365,11 @@ def _pixabay_pick(tries: list[tuple[str, bool]], used, min_sec, key, context: st
         pool = pool[:JUDGE_MAX]
         idx, alt = _judge(pool, q, context)
         judged += 1
-        if idx is None:
-            return _take(pool[0], used)
+        if idx is None:  # 판단 실패 — 고양이 태그 있는 후보만 (없으면 다음 검색어로)
+            c = _first_cat(pool)
+            if c:
+                return _take(c, used)
+            continue
         if idx >= 0:
             print(f"    ✔ '{q}' 후보 {len(pool)}개 중 내용에 맞는 영상 선택")
             return _take(pool[idx], used)
