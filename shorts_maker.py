@@ -37,6 +37,7 @@ def _ffmpeg() -> str:
 
 FFMPEG = _ffmpeg()
 FONT_FILE = BASE / "fonts" / "Pretendard-ExtraBold.otf"  # 프로젝트 내장 한글 폰트 (OFL, 어느 OS든 동일)
+FONT_SEMI = "Pretendard SemiBold"   # 자막 · 라벨 · 슬로건 (11/30 세련된 디자인으로 가늘게)
 FONT_NAME = "Pretendard ExtraBold"  # 기본 패밀리명(nameID 1) — Linux fontconfig는 "Pretendard"로 못 찾아 □로 깨짐
 DEFAULT_VOICE = "ko-KR-SunHiNeural"  # 남성: ko-KR-InJoonNeural
 PAUSE_SEC = 0.35   # 문장 사이 여백
@@ -178,13 +179,13 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Cap,{FONT_NAME},82,{YELLOW},&H00FFFFFF,&H60000000,&H80000000,0,0,0,0,100,100,0,0,1,3,3,5,70,70,0,1
-Style: Title,{FONT_NAME},60,&H00FFFFFF,&H00FFFFFF,&H70000000,&H80000000,0,0,0,0,100,100,-1,0,1,2,3,7,80,200,0,1
-Style: Hook,{FONT_NAME},112,&H00FFFFFF,&H00FFFFFF,&H50000000,&H70000000,0,0,0,0,100,100,-2,0,1,4,5,5,80,80,0,1
-Style: Label,{FONT_NAME},28,{YELLOW},&H00FFFFFF,&H70000000,&H80000000,0,0,0,0,100,100,4,0,1,1,2,7,80,80,0,1
+Style: Cap,{FONT_SEMI},66,&H00FFFFFF,&H8CFFFFFF,&H50000000,&H90000000,0,0,0,0,100,100,0,0,1,2,3,5,80,80,0,1
+Style: Title,{FONT_NAME},52,&H00FFFFFF,&H00FFFFFF,&H60000000,&H80000000,0,0,0,0,100,100,-1,0,1,1,3,7,80,200,0,1
+Style: Hook,{FONT_NAME},96,&H00FFFFFF,&H00FFFFFF,&H50000000,&H70000000,0,0,0,0,100,100,-2,0,1,3,4,5,100,100,0,1
+Style: Label,{FONT_SEMI},26,{YELLOW},&H00FFFFFF,&H70000000,&H80000000,0,0,0,0,100,100,5,0,1,0,2,7,80,80,0,1
 Style: Shape,{FONT_NAME},10,&H00000000,&H00000000,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
-Style: Mark,{FONT_NAME},34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,2,0,3,60,60,0,1
-Style: Slogan,{FONT_NAME},56,&H00FFFFFF,&H00FFFFFF,&H60000000,&H80000000,0,0,0,0,100,100,0,0,1,2,3,5,60,60,0,1
+Style: Mark,{FONT_SEMI},26,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,2,0,1,1,0,9,60,60,0,1
+Style: Slogan,{FONT_SEMI},42,&H00FFFFFF,&H00FFFFFF,&H60000000,&H80000000,0,0,0,0,100,100,2,0,1,1,3,5,60,60,0,1
 Style: Card,{FONT_NAME},84,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,0,0,1,7,4,8,70,70,0,1
 Style: QNum,{FONT_NAME},60,{YELLOW},&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,4,0,1,5,2,8,90,90,0,1
 Style: Count,{FONT_NAME},300,&H00FFFFFF,&H00FFFFFF,&H00000000,&HA0000000,0,0,0,0,100,100,0,0,1,12,6,5,40,40,0,1
@@ -196,17 +197,17 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     lines = []
     t0, t1 = ass_time(0), ass_time(total)
     # 위아래를 살짝 어둡게 (밝은 배경에서도 제목·막대가 또렷하게)
-    lines.append(f"Dialogue: 0,{t0},{t1},Shape,,0,0,0,,{{\\an7\\pos(0,0)\\1a&H90&\\blur80\\p1}}"
-                 f"m -100 -100 l {W + 100} -100 {W + 100} 520 -100 520{{\\p0}}")
-    lines.append(f"Dialogue: 0,{t0},{t1},Shape,,0,0,0,,{{\\an7\\pos(0,0)\\1a&HA0&\\blur80\\p1}}"
-                 f"m -100 {H - 330} l {W + 100} {H - 330} {W + 100} {H + 100} -100 {H + 100}{{\\p0}}")
+    lines.append(f"Dialogue: 0,{t0},{t1},Shape,,0,0,0,,{{\\an7\\pos(0,0)\\1a&HAA&\\blur90\\p1}}"
+                 f"m -100 -100 l {W + 100} -100 {W + 100} 440 -100 440{{\\p0}}")
+    lines.append(f"Dialogue: 0,{t0},{t1},Shape,,0,0,0,,{{\\an7\\pos(0,0)\\1a&HB8&\\blur90\\p1}}"
+                 f"m -100 {H - 360} l {W + 100} {H - 360} {W + 100} {H + 100} -100 {H + 100}{{\\p0}}")
     if title:
         # 첫 화면 후킹: 처음 HOOK초 동안 제목을 화면 가운데 크게(핵심 말 노랑) + 배경 살짝 어둡게
         # → 끝날 때 위로 작아지며 사라지고, 그 자리에 평소 작은 제목이 나타남 (쇼츠는 첫 1~2초 화면이 사실상 썸네일)
         hook = min(1.6, total * 0.3)
         ms = round(hook * 1000)
         th = ass_time(hook)
-        lines.append(f"Dialogue: 1,{t0},{th},Shape,,0,0,0,,{{\\an7\\pos(0,0)\\1c&H000000&\\1a&H70&\\fad(0,300)\\p1}}"
+        lines.append(f"Dialogue: 1,{t0},{th},Shape,,0,0,0,,{{\\an7\\pos(0,0)\\1c&H000000&\\1a&H98&\\fad(0,300)\\p1}}"
                      f"m 0 0 l {W} 0 {W} {H} 0 {H}{{\\p0}}")
         lines.append(f"Dialogue: 4,{t0},{th},Hook,,0,0,0,,{{\\an5\\move(540,860,540,330,{ms - 380},{ms})"
                      f"\\fscx92\\fscy92\\t(0,180,\\fscx100\\fscy100)\\t({ms - 380},{ms},\\fscx50\\fscy50)"
@@ -217,27 +218,28 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         if label:
             lines.append(f"Dialogue: 2,{ts},{t1},Label,,0,0,0,,{{\\an7\\move({x - 24},{y},{x},{y},0,260)"
                          f"\\fad(200,300)}}{ass_escape(label)}")
-            lines.append(f"Dialogue: 2,{ts},{t1},Shape,,0,0,0,,{{\\an7\\move({x - 24},{y + 46},{x},{y + 46},0,260)"
-                         f"\\1c{GOLD}\\fad(200,300)\\p1}}m 0 0 l 44 0 44 4 0 4{{\\p0}}")  # 라벨 밑 짧은 노랑 선
-            y += 66
+            lines.append(f"Dialogue: 2,{ts},{t1},Shape,,0,0,0,,{{\\an7\\move({x - 24},{y + 44},{x},{y + 44},0,260)"
+                         f"\\1c{GOLD}\\fad(200,300)\\p1}}m 0 0 l 32 0 32 3 0 3{{\\p0}}")  # 라벨 밑 짧은 주황 선
+            y += 62
         lines.append(f"Dialogue: 2,{ts},{t1},Title,,0,0,0,,{{\\an7\\move({x - 40},{y},{x},{y},60,360)"
                      f"\\fad(250,300)}}{_title_text(title, title_point)}")
     # 하단: 진행 막대(영상이 끝날 때까지 차오름) + 채널 표시
-    bar_y = H - 120
-    lines.append(f"Dialogue: 1,{t0},{t1},Shape,,0,0,0,,{{\\an7\\pos(60,{bar_y})\\1c&HFFFFFF&\\1a&HB0&\\p1}}"
-                 f"m 0 0 l {W - 120} 0 {W - 120} 10 0 10{{\\p0}}")
+    # (11/30 개편) 진행 막대는 가늘게 맨 위로(스토리처럼), 채널 표시는 오른쪽 위에 작게
+    bar_y = 96
+    lines.append(f"Dialogue: 1,{t0},{t1},Shape,,0,0,0,,{{\\an7\\pos(60,{bar_y})\\1c&HFFFFFF&\\1a&HC8&\\p1}}"
+                 f"m 0 0 l {W - 120} 0 {W - 120} 4 0 4{{\\p0}}")
     lines.append(f"Dialogue: 2,{t0},{t1},Shape,,0,0,0,,{{\\an7\\pos(60,{bar_y})\\1c{GOLD}\\fscx0"
-                 f"\\t(0,{round(total * 1000)},\\fscx100)\\p1}}m 0 0 l {W - 120} 0 {W - 120} 10 0 10{{\\p0}}")
-    lines.append(f"Dialogue: 2,{t0},{t1},Mark,,0,0,0,,{{\\an3\\pos({W - 60},{bar_y - 22})\\1a&H40&}}@gonyangcat")
+                 f"\\t(0,{round(total * 1000)},\\fscx100)\\p1}}m 0 0 l {W - 120} 0 {W - 120} 4 0 4{{\\p0}}")
+    lines.append(f"Dialogue: 2,{t0},{t1},Mark,,0,0,0,,{{\\an9\\pos({W - 60},{bar_y + 28})\\1a&H50&}}@gonyangcat")
     # 자막 자리 뒤만 은은하게 어둡게 (박스 없이도 밝은 배경에서 읽히게)
-    lines.append(f"Dialogue: 0,{t0},{t1},Shape,,0,0,0,,{{\\an7\\pos(0,0)\\1a&HB4&\\blur70\\p1}}"
-                 f"m -100 1170 l {W + 100} 1170 {W + 100} 1490 -100 1490{{\\p0}}")
+    lines.append(f"Dialogue: 0,{t0},{t1},Shape,,0,0,0,,{{\\an7\\pos(0,0)\\1a&HC8&\\blur70\\p1}}"
+                 f"m -100 1200 l {W + 100} 1200 {W + 100} 1520 -100 1520{{\\p0}}")
     # 마지막 2.6초: 슬로건 (제목처럼 흰 글씨 + '모든 것'만 주황, 짧은 주황 선 위에)
     s0 = max(0.0, total - 2.6)
     fade = "\\fad(250,250)"
-    lines.append(f"Dialogue: 3,{ass_time(s0)},{t1},Shape,,0,0,0,,{{\\an8\\pos(518,1515)\\1c{GOLD}{fade}\\p1}}"
-                 "m 0 0 l 44 0 44 4 0 4{\\p0}")
-    lines.append(f"Dialogue: 3,{ass_time(s0)},{t1},Slogan,,0,0,0,,{{\\an5\\move(540,1585,540,1570,0,300){fade}}}"
+    lines.append(f"Dialogue: 3,{ass_time(s0)},{t1},Shape,,0,0,0,,{{\\an8\\pos(518,1520)\\1c{GOLD}{fade}\\p1}}"
+                 "m 0 0 l 32 0 32 3 0 3{\\p0}")
+    lines.append(f"Dialogue: 3,{ass_time(s0)},{t1},Slogan,,0,0,0,,{{\\an5\\move(540,1590,540,1575,0,300){fade}}}"
                  f"고양이에 대한 {{\\c{GOLD}}}모든 것")
     hide, low = set(), {}
     if quiz:
@@ -250,7 +252,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         for ci, chunk in enumerate(chunks):
             c_start = s_start + chunk[0][0]
             c_end = s_start + chunks[ci + 1][0][0] if ci + 1 < len(chunks) else s_end - 0.05
-            y = low.get(si, 1330)  # 슬로건(1560)보다 위
+            y = low.get(si, 1360)  # 슬로건(1570)보다 위, 쇼츠 하단 UI(제목·버튼)보다 위
             parts = []
             for wi, (w_start, w_dur, text) in enumerate(chunk):
                 nxt = chunk[wi + 1][0] if wi + 1 < len(chunk) else w_start + w_dur
@@ -265,10 +267,10 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 def make_bg_clip(src: str | None, length: float, out: Path, idx: int):
     """1080x1920, 약간 확대 후 천천히 패닝 + 어둡게 + 비네팅."""
     # 시네마틱 톤: 살짝 S커브 대비 + 따뜻한 하이라이트/차가운 그림자 + 은은한 필름 그레인 + 비네팅
-    look = ("eq=brightness=-0.03:saturation=1.12:contrast=1.06,"
-            "curves=all='0/0.02 0.25/0.21 0.5/0.5 0.75/0.79 1/0.98',"
-            "colorbalance=rs=-0.03:bs=0.04:rh=0.04:bh=-0.03,"
-            "vignette=PI/5,noise=alls=4:allf=t,fps=30,format=yuv420p")
+    look = ("eq=brightness=-0.02:saturation=1.04:contrast=1.04,"
+            "curves=all='0/0.02 0.25/0.22 0.5/0.5 0.75/0.78 1/0.98',"
+            "colorbalance=rs=-0.02:bs=0.03:rh=0.03:bh=-0.02,"
+            "vignette=PI/6,fps=30,format=yuv420p")
     if src:
         sx, sy = int(W * 1.12) // 2 * 2, int(H * 1.12) // 2 * 2
         base = f"scale={sx}:{sy}:force_original_aspect_ratio=increase:flags=lanczos,crop={sx}:{sy}"
@@ -496,7 +498,8 @@ def make_shorts(script: str, out_path, title: str = "", voice: str = DEFAULT_VOI
         # 3) 자막 + 음악(+ 퀴즈 효과음) 합성
         (tmp / "subs.ass").write_text(build_ass(title, timeline, total, label, quiz, title_point), encoding="utf-8")
         (tmp / "fonts").mkdir()
-        shutil.copy(FONT_FILE, tmp / "fonts" / FONT_FILE.name)
+        for f in FONT_FILE.parent.glob("*.otf"):
+            shutil.copy(f, tmp / "fonts" / f.name)
         bgm = pick_bgm(bgm_mood)
         cmd = [FFMPEG, "-y", "-i", "bg.mp4", "-i", "voice.wav"]
         vgraph = "[0:v]ass=subs.ass:fontsdir=fonts[v]"

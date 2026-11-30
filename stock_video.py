@@ -95,7 +95,8 @@ SYNONYMS = {"puppy": "dog", "puppies": "dog", "doggy": "dog", "kitten": "cat", "
 SKIP_TAGS = {"cartoon", "animation", "illustration", "render", "3d"}
 # 'cat' 태그가 붙은 야생 큰고양이 — 고양이 채널엔 안 씀 (11/22 시험 2호에 호랑이가 나옴). 실사 · 애니메이션 모두 제외
 BIG_CATS = {"tiger", "lion", "leopard", "cheetah", "jaguar", "panther", "puma", "cougar", "lynx", "bobcat", "ocelot",
-            "serval", "caracal", "wildcat", "predator", "zoo", "safari", "wildlife", "mammal"}
+            "serval", "caracal", "wildcat", "predator", "zoo", "safari", "wildlife", "mammal",
+            "老虎", "狮子", "豹", "虎", "ライオン", "トラ", "虎", "тигр", "лев", "tigre", "león", "leon", "leone", "löwe", "tiger"}
 ADJECTIVES = {"cute", "happy", "little", "small", "big", "beautiful", "young", "old", "calm", "cozy", "bright", "golden",
               "tabby", "black", "white", "orange", "calico", "gray", "grey", "ginger", "fluffy", "furry", "baby", "tiny",
               "fat", "stray", "street", "domestic", "adorable", "funny"}
@@ -114,6 +115,19 @@ CAT_GENERIC = ["cat", "kitten", "cat sitting", "cat lying", "cat walking", "cat 
                "고양이", "아기 고양이", "새끼 고양이", "길고양이", "집고양이", "치즈 고양이", "검은 고양이", "하얀 고양이",
                "고양이 낮잠", "고양이 놀이", "고양이 얼굴", "고양이 눈", "고양이 발", "고양이 창밖", "고양이 햇살", "냥이"]
 CAT_WORDS = {"cat", "kitten", "kitty", "고양이", "냥이"}
+# 여러 나라 말 고양이 검색어 (검색어, Pixabay 언어코드) — Pixabay 는 이 언어들을 지원
+CAT_MULTI = [
+    ("猫", "zh"), ("小猫", "zh"), ("猫咪 睡觉", "zh"), ("橘猫", "zh"), ("黑猫", "zh"), ("萌宠 猫", "zh"),
+    ("猫", "ja"), ("子猫", "ja"), ("ねこ 昼寝", "ja"), ("三毛猫", "ja"), ("野良猫", "ja"),
+    ("gato", "es"), ("gatito", "es"), ("gato durmiendo", "es"), ("gato atigrado", "es"),
+    ("chat", "fr"), ("chaton", "fr"), ("chat qui dort", "fr"), ("chat roux", "fr"),
+    ("Katze", "de"), ("Kätzchen", "de"), ("Katze schläft", "de"), ("Hauskatze", "de"),
+    ("gatto", "it"), ("gattino", "it"), ("gato", "pt"), ("gatinho", "pt"),
+    ("кот", "ru"), ("котёнок", "ru"), ("кошка спит", "ru"),
+    ("kedi", "tr"), ("yavru kedi", "tr"), ("kucing", "id"), ("anak kucing", "id"),
+    ("mèo", "vi"), ("แมว", "th"), ("kat", "nl"), ("kot", "pl"), ("macska", "hu"), ("katt", "sv"),
+]
+LANG_OF = dict(CAT_MULTI)
 
 
 def _cat_extras(query: str, extras: list[str]) -> list[str]:
@@ -126,6 +140,8 @@ def _cat_extras(query: str, extras: list[str]) -> list[str]:
     more = []
     for t in random.sample(CAT_TYPES, 3):
         more.append(f"{t} {action1}".strip())  # 같은 행동, 다른 고양이 (예: "black cat sleeping")
+    # 여러 나라 말(중국어·일본어·스페인어·프랑스어 …)로도 검색 — 같은 고양이도 나라마다 태그가 달라 전혀 다른 영상이 나옴 (11/30 요청)
+    more += [q for q, _ in random.sample(CAT_MULTI, 3)]
     more.append(random.choice([g for g in CAT_GENERIC if re.search("[가-힣]", g)]))  # 한국어 일반 검색어 하나
     # 가끔은 애니메이션·일러스트 스타일 고양이도 후보에 (사용자 11/22 요청) — 한 영상에 ANIM_MAX 장면까지
     if ANIM_USED[0] < ANIM_MAX and random.random() < 0.45:
@@ -269,6 +285,8 @@ def _take(cand, used) -> str:
 
 
 def _lang(q: str) -> str:
+    if q in LANG_OF:
+        return LANG_OF[q]
     return "ko" if re.search("[가-힣]", q) else "en"
 
 
@@ -299,6 +317,12 @@ def _mixed_pool(queries: list[str], used, min_sec, key) -> list:
     return pool
 
 
+def _first_cat(pool: list):
+    """판정에서 다 떨어졌을 때 대신 쓸 후보 — 영어 태그에 고양이가 있는 것만 (다국어 검색 결과에 늑대·강아지가 섞여 나옴). 없으면 None."""
+    want = {"cat", "kitten", "kitty", "feline"}
+    return next((c for c in pool if _tag_words(c[3].get("tags", "")) & want), None)
+
+
 def _pixabay_pick(tries: list[tuple[str, bool]], used, min_sec, key, context: str, extras=()) -> str | None:
     """검색어를 차례로 넓혀 가며 후보를 모으고, 문장에 맞는 영상을 골라 다운로드.
     extras(다른 영어 표현 · 한국어 검색어)가 있으면 첫 판단은 모든 검색어 후보를 섞은 묶음으로."""
@@ -317,7 +341,7 @@ def _pixabay_pick(tries: list[tuple[str, bool]], used, min_sec, key, context: st
                 print(f"    ✔ 검색어 {len(queries)}개({' / '.join(queries)}) 후보 {len(pool)}개 중 선택")
                 return _take(pool[idx], used)
             print(f"    ✘ 섞은 후보 {len(pool)}개 모두 내용과 안 맞음" + (f" → '{alt}' 로 다시" if alt else ""))
-            first = pool[0]
+            first = _first_cat(pool)
             if alt:
                 queue.insert(0, (alt, True))
                 alts += 1
@@ -344,7 +368,7 @@ def _pixabay_pick(tries: list[tuple[str, bool]], used, min_sec, key, context: st
             print(f"    ✔ '{q}' 후보 {len(pool)}개 중 내용에 맞는 영상 선택")
             return _take(pool[idx], used)
         print(f"    ✘ '{q}' 후보 {len(pool)}개 모두 내용과 안 맞음" + (f" → '{alt}' 로 다시" if alt and alts < 2 else ""))
-        first = first or pool[0]
+        first = first or _first_cat(pool)
         if alt and alts < 2:  # Gemini가 제안한 더 넓은 검색어를 바로 다음에 (최대 2번)
             queue.insert(0, (alt, True))
             alts += 1

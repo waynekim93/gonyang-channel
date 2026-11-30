@@ -98,12 +98,21 @@ SLOTS = {
 BASE_TAGS = ["고양이", "고양이상식", "집사", "냥이", "고양이행동", "고냥이", "Shorts"]
 SUBSCRIBE = "https://www.youtube.com/@gonyangcat?sub_confirmation=1"
 # 마무리 문장: 매번 구독 유도는 피하고 댓글 질문 위주로 섞음 — 직전 영상과 같은 종류는 안 씀
+# 구독 권유 예시 문장 (11/30) — 매번 이 중 몇 개만 무작위로 보여 줘서 마무리가 영상마다 달라지게 함
+SUB_LINES = ["구독하고 매일 새로운 고양이 정보 받아가세요!", "구독하면 내일은 또 다른 냥이 비밀이 도착해요.",
+             "고양이 궁금증, 구독 한 번이면 매일 해결돼요.", "더 많은 고양이 상식이 궁금하다면 구독해 주세요.",
+             "구독하고 우리 냥이 박사 되어 보세요.", "매일 하나씩, 고양이 지식이 쌓이는 채널이에요."]
+SUB_FUN_LINES = ["구독 안 하면 냥이가 오늘 밤 새벽 네 시에 깨울지도 몰라요.", "구독은 냥이 간식 한 번 챙기는 마음으로 가볍게!",
+                 "구독 버튼도 꾹꾹이처럼 한 번 눌러 주세요.", "이 정보 몰랐다면 구독부터. 냥이가 지켜보고 있어요.",
+                 "구독하면 고냥이가 매일 냥이 통역사가 되어 드려요.", "집사 레벨 업은 구독에서 시작돼요."]
 CTAS = {
     "comment": ("마지막 문장은 시청자가 자기 고양이 이야기를 댓글로 쓰고 싶어지는 짧은 질문. 주제에 딱 맞게, 답하기 쉽게 "
                 "(예: '여러분 집 냥이는 이럴 때 어떻게 하나요?', '우리 냥이도 이러는지 댓글로 알려 주세요'). '댓글로!'는 붙여도 되고 안 붙여도 됨.", 4),
     "debate": ("마지막 문장은 의견이 갈릴 만한 양자택일 질문 (예: '습식 vs 건식, 우리 집 냥이의 선택은?').", 2),
-    "subscribe": ("마지막 문장은 짧고 자연스러운 구독 권유. 부담스럽지 않게 한 마디 "
-                  "(예: '냥이에 대한 모든 것, 고냥이가 알려 드릴게요.').", 2),
+    "subscribe": ("마지막 문장은 짧고 자연스러운 구독 권유. 부담스럽지 않게 한 마디. 아래 예시는 분위기만 참고하고 "
+                  "그대로 베끼지 말고 이 영상 주제에 맞게 새로 쓸 것 (예: {ex}).", 3),
+    "subscribe_fun": ("마지막 문장은 재치 있고 웃긴 구독 권유 — 집사의 일상 · 냥이의 시점 · 말장난을 살려 피식 웃게. "
+                      "아래 예시는 분위기만 참고하고 그대로 베끼지 말고 이 영상 주제에 맞게 새로 쓸 것 (예: {ex}).", 3),
     "save": ("마지막 문장은 '나중에 우리 냥이한테 필요할 때 보시게 저장해 두세요' 같은 저장 유도.", 1),
     "none": ("마지막 문장은 따로 행동을 권하지 말고, 여운이 남는 한 줄 정리로 끝내기.", 1),
 }
@@ -192,7 +201,12 @@ def run_once(slot: str, topic: str | None, upload: bool, privacy: str, category:
     last_cta = history[-1].get("cta") if history else None
     pool = {k: v for k, v in CTAS.items() if k != last_cta}
     cta_key = random.choices(list(pool), weights=[w for _, w in pool.values()])[0]
+    if os.environ.get("CTA") in CTAS:  # 시험용: CTA=subscribe_fun 처럼 마무리 종류 고정
+        cta_key = os.environ["CTA"]
     cta = pool[cta_key][0]
+    if "{ex}" in cta:
+        lines = SUB_FUN_LINES if cta_key == "subscribe_fun" else SUB_LINES
+        cta = cta.replace("{ex}", " / ".join(f"'{x}'" for x in random.sample(lines, 2)))
     s = write_script(f"{topic}\n(채널 콘셉트: {PROFILE})\n(카테고리 지침: {guide})\n(마무리: {cta})"
                      + (f"\n(확인된 사실 — 숫자는 여기 있는 것만, [불확실]은 숫자 빼고:\n{facts})" if facts else
                         "\n(검색 확인을 못 함 — 약 용량·나이·체중·기간·횟수 같은 구체적 숫자와 병 진단 · 치료법 단정은 "
