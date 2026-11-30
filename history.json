@@ -699,5 +699,61 @@
    "pixabay:130424",
    "pixabay:131919"
   ]
+ },
+ {
+  "date": "2026-11-30T23:39+09:00",
+  "slot": "evening",
+  "category": "care",
+  "topic": "고양이 화장실을 사주자마자 엉뚱한 곳에 실수하는 의외의 반전 이유",
+  "title": "고양이 화장실을 바꾸면 실수하는 진짜 이유",
+  "file": "20261130_2339_evening_고양이_화장실을_바꾸면_실수하는_진짜_이유.mp4",
+  "video_id": "9k6JdUxEkrM",
+  "cta": "subscribe",
+  "publish_at": "2026-12-01T18:00:00+09:00",
+  "clips": [
+   "pixabay:187890",
+   "pixabay:76390",
+   "pixabay:3245",
+   "pixabay:280132",
+   "pixabay:40353",
+   "pixabay:65441"
+  ]
+ },
+ {
+  "date": "2026-11-30T23:45+09:00",
+  "slot": "night",
+  "category": "danger",
+  "topic": "고양이 간식에 무심코 섞어 준 '우유', 사실은 배탈 지름길인 의외의 반전 이유",
+  "title": "고양이 우유 배탈 나는 진짜 이유",
+  "file": "20261130_2345_night_고양이_우유_배탈_나는_진짜_이유.mp4",
+  "video_id": "Y2ptO-dRfyg",
+  "cta": "comment",
+  "publish_at": "2026-12-01T20:00:00+09:00",
+  "clips": [
+   "pixabay:300349",
+   "pixabay:45614",
+   "pixabay:221207",
+   "pixabay:28389",
+   "pixabay:168346",
+   "pixabay:24503"
+  ]
+ },
+ {
+  "date": "2026-11-30T23:54+09:00",
+  "slot": "late",
+  "category": "behavior",
+  "topic": "고양이가 창밖을 멍하니 쳐다보며 '앍앍' 이상한 소리를 내는 의외의 반전 이유",
+  "title": "고양이가 창밖을 보며 앍앍 소리 내는 이유",
+  "file": "20261130_2354_late_고양이가_창밖을_보며_앍앍_소리_내는_이유.mp4",
+  "video_id": "y19u0QhBUQ8",
+  "cta": "subscribe_fun",
+  "publish_at": "2026-12-01T22:00:00+09:00",
+  "clips": [
+   "pixabay:331080",
+   "pixabay:357480",
+   "pixabay:293713",
+   "pixabay:342418",
+   "pixabay:112966"
+  ]
  }
 ]
