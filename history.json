@@ -774,5 +774,62 @@
    "pixabay:51890",
    "pixabay:133960"
   ]
+ },
+ {
+  "date": "2026-12-02T00:23+09:00",
+  "slot": "evening",
+  "category": "breed",
+  "topic": "스코티시 폴드가 귀를 접고 태어나는 슬프고 신비로운 반전 비밀",
+  "title": "스코티시 폴드가 귀를 접고 태어나는 슬픈 비밀",
+  "file": "20261202_0023_evening_스코티시_폴드가_귀를_접고_태어나는_슬픈_비밀.mp4",
+  "video_id": "i_8Ih33aCi4",
+  "cta": "subscribe_fun",
+  "publish_at": "2026-12-02T18:00:00+09:00",
+  "clips": [
+   "pixabay-img:5932241",
+   "pixabay:20830",
+   "pixabay-img:1071846",
+   "pixabay-img:2310384",
+   "pixabay-img:5906435",
+   "pixabay-img:4728352"
+  ]
+ },
+ {
+  "date": "2026-12-02T00:34+09:00",
+  "slot": "night",
+  "category": "food",
+  "topic": "고양이가 밥을 먹자마자 바로 그루밍을 열심히 하는 의외의 반전 이유",
+  "title": "고양이가 밥 먹자마자 그루밍하는 진짜 이유",
+  "file": "20261202_0034_night_고양이가_밥_먹자마자_그루밍하는_진짜_이유.mp4",
+  "video_id": "BBGmeRjHmT0",
+  "cta": "subscribe",
+  "publish_at": "2026-12-02T20:00:00+09:00",
+  "clips": [
+   "pixabay:215338",
+   "pixabay:256770",
+   "pixabay:290529",
+   "pixabay:108634",
+   "pixabay:240236",
+   "pixabay:210516"
+  ]
+ },
+ {
+  "date": "2026-12-02T00:43+09:00",
+  "slot": "late",
+  "category": "health",
+  "topic": "사료를 바꿨더니 갑자기 똥에서 냄새가 독해진 의외의 반전 이유",
+  "title": "사료를 바꿨더니 똥 냄새가 독해진 진짜 이유",
+  "file": "20261202_0043_late_사료를_바꿨더니_똥_냄새가_독해진_진짜_이유.mp4",
+  "video_id": "2gtLjWH7GjE",
+  "cta": "comment",
+  "publish_at": "2026-12-02T22:00:00+09:00",
+  "clips": [
+   "pixabay:51358",
+   "pixabay:49505",
+   "pixabay:210519",
+   "pixabay:137613",
+   "pixabay:137615",
+   "pixabay:241974"
+  ]
  }
 ]
