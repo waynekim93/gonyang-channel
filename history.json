@@ -851,5 +851,61 @@
    "pixabay:254302",
    "pixabay:167029"
   ]
+ },
+ {
+  "date": "2026-12-03T00:24+09:00",
+  "slot": "evening",
+  "category": "care",
+  "topic": "고양이 화장실 모래를 새로 싹 갈아줬을 때 유독 미친 듯이 우다다를 뛰는 반전 이유",
+  "title": "고양이 화장실 모래를 갈면 우다다 뛰는 이유",
+  "file": "20261203_0024_evening_고양이_화장실_모래를_갈면_우다다_뛰는_이유.mp4",
+  "video_id": "bdt-Rt0O29I",
+  "cta": "subscribe_fun",
+  "publish_at": "2026-12-03T18:00:00+09:00",
+  "clips": [
+   "pixabay:331924",
+   "pixabay:3718",
+   "pixabay:227104",
+   "pixabay:64931",
+   "pixabay:116727",
+   "pixabay:130789"
+  ]
+ },
+ {
+  "date": "2026-12-03T00:31+09:00",
+  "slot": "night",
+  "category": "behavior",
+  "topic": "고양이가 이불이나 옷에 꾹꾹이를 하다가 침을 흘리는 진짜 이유",
+  "title": "고양이가 꾹꾹이 하다가 침 흘리는 진짜 이유",
+  "file": "20261203_0031_night_고양이가_꾹꾹이_하다가_침_흘리는_진짜_이유.mp4",
+  "video_id": "XhXjQN2sJQk",
+  "cta": "comment",
+  "publish_at": "2026-12-03T20:00:00+09:00",
+  "clips": [
+   "pixabay:362531",
+   "pixabay:9324",
+   "pixabay:122610",
+   "pixabay:175587"
+  ]
+ },
+ {
+  "date": "2026-12-03T00:36+09:00",
+  "slot": "late",
+  "category": "breed",
+  "topic": "올블랙 고양이가 유독 성격이 순하고 '개냥이'가 많은 의외의 반전 이유",
+  "title": "검은 고양이 개냥이가 많은 이유",
+  "file": "20261203_0036_late_검은_고양이_개냥이가_많은_이유.mp4",
+  "video_id": "TeAHCpqHUQw",
+  "cta": "debate",
+  "publish_at": "2026-12-03T22:00:00+09:00",
+  "clips": [
+   "pixabay:37276",
+   "pixabay:206724",
+   "pixabay:295887",
+   "pixabay:78",
+   "pixabay:387436",
+   "pixabay:381705",
+   "pixabay:351176"
+  ]
  }
 ]
