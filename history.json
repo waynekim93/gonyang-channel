@@ -927,5 +927,61 @@
    "pixabay:191286",
    "pixabay:33328"
   ]
+ },
+ {
+  "date": "2026-12-04T00:40+09:00",
+  "slot": "evening",
+  "category": "behavior",
+  "topic": "고양이가 집사 얼굴에 엉덩이를 다짜고짜 들이밀고 앉는 의외의 반전 속마음",
+  "title": "고양이가 집사 얼굴에 엉덩이 밀어붙이는 이유",
+  "file": "20261204_0040_evening_고양이가_집사_얼굴에_엉덩이_밀어붙이는_이유.mp4",
+  "video_id": "U9Uok39aue0",
+  "cta": "none",
+  "publish_at": "2026-12-04T18:00:00+09:00",
+  "clips": [
+   "pixabay:67979",
+   "pixabay:240237",
+   "pixabay:210506",
+   "pixabay:132631",
+   "pixabay:142005",
+   "pixabay:242950"
+  ]
+ },
+ {
+  "date": "2026-12-04T00:52+09:00",
+  "slot": "night",
+  "category": "health",
+  "topic": "고양이 눈구석에 얇은 '흰 막'이 슬쩍 보일 때 그냥 넘어가면 안 되는 의외의 반전 이유",
+  "title": "고양이 눈에 보이는 흰 막, 그냥 두면 안 되는 이유",
+  "file": "20261204_0052_night_고양이_눈에_보이는_흰_막,_그냥_두면_안_되는_이유.mp4",
+  "video_id": "PK3QiDzLBvI",
+  "cta": "subscribe_fun",
+  "publish_at": "2026-12-04T20:00:00+09:00",
+  "clips": [
+   "pixabay:331926",
+   "pixabay:148947",
+   "pixabay:40675",
+   "pixabay:377502",
+   "pixabay:128026",
+   "pixabay:65439"
+  ]
+ },
+ {
+  "date": "2026-12-04T01:04+09:00",
+  "slot": "late",
+  "category": "behavior",
+  "topic": "고양이가 식빵을 굽듯 앞발을 싹 감추고 엎드리는 진짜 이유",
+  "title": "고양이가 식빵을 굽는 진짜 이유",
+  "file": "20261204_0104_late_고양이가_식빵을_굽는_진짜_이유.mp4",
+  "video_id": "0b8TLlbOUoA",
+  "cta": "subscribe",
+  "publish_at": "2026-12-04T22:00:00+09:00",
+  "clips": [
+   "pixabay:178524",
+   "pixabay:246111",
+   "pixabay:378419",
+   "pixabay:135137",
+   "pixabay:67976"
+  ]
  }
 ]
