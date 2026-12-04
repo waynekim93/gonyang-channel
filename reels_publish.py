@@ -131,6 +131,10 @@ def main():
     p.add_argument("--loop", type=int, default=0, help="이 분 동안 1분마다 반복 (지난 영상 몰아 올리기용)")
     a = p.parse_args()
     end = time.time() + a.loop * 60
+    if a.dry:  # R2 쓰기·삭제 권한 점검 (완료 표시를 못 쓰면 같은 영상을 또 올리게 됨)
+        reels_r2.put("gonyang/_write_test", b"ok")
+        reels_r2.delete("gonyang/_write_test")
+        print("R2 쓰기·삭제 OK")
     all_failed = []
     while True:
         t0 = time.time()
