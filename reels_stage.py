@@ -8,6 +8,7 @@ import argparse
 import json
 from datetime import datetime, timedelta, timezone
 
+import os
 import reels_r2
 from settings import BASE
 
@@ -28,9 +29,49 @@ def slot_id(publish_at: str) -> str:
     return datetime.fromisoformat(publish_at).strftime("%Y%m%dT%H%M")
 
 
+TAG_PROMPT = """인스타그램 릴스 문구를 만들어줘. 고양이 지식 채널 '고냥이'의 영상이야.
+영상 제목: {title}
+영상 주제: {topic}
+카테고리: {category}
+
+- intro: 제목을 반복하지 말고, 영상을 보고 싶게 만드는 다른 말로 한 줄 소개 (40자 이내, 이모지 없이, 해시태그 없이)
+- tags: 이 영상 내용에 딱 맞는 구체적인 해시태그 8개 (# 없이, 띄어쓰기 없이, 한국어).
+  '고양이' 같은 넓은 태그만 쓰지 말고, 영상에 나온 품종(러시안블루, 코리안숏헤어, 페르시안 등)·증상·행동·음식·물건처럼
+  세밀한 것을 우선. 영상과 무관한 품종·태그는 절대 넣지 말 것. 넓은 태그는 최대 2개.
+JSON으로만 답해: {{"intro": "...", "tags": ["...", ...]}}"""
+
+
+def smart_text(rec: dict) -> dict | None:
+    """영상 제목·주제로 맞춤 소개 문구 + 세부 해시태그를 만든다 (실패하면 None → 카테고리 기본 태그)."""
+    try:
+        if not os.environ.get("GEMINI_API_KEY"):
+            return None
+        from google import genai
+        from google.genai import types
+        import script_writer as sw
+        client = genai.Client(api_key=os.environ["GEMINI_API_KEY"], http_options=sw.HTTP)
+        prompt = TAG_PROMPT.format(title=rec.get("title", ""), topic=rec.get("topic", ""), category=rec.get("category", ""))
+        config = types.GenerateContentConfig(response_mime_type="application/json", temperature=0.4)
+        fixed = os.environ.get("GEMINI_MODEL")
+        resp = sw._generate(client, [fixed] if fixed else sw.FALLBACK_MODELS, prompt, config)
+        d = json.loads(resp.text)
+        tags = [str(t).lstrip("#").replace(" ", "") for t in d["tags"] if str(t).strip()][:8]
+        intro = str(d["intro"]).strip().replace("#", "")
+        return {"intro": intro, "tags": tags} if intro and len(tags) >= 3 else None
+    except BaseException as e:  # SystemExit 포함 — 문구 생성 실패가 릴스 준비를 막으면 안 됨
+        print(f"  (맞춤 문구 실패 → 기본 태그: {str(e)[:80]})")
+        return None
+
+
 def caption(rec: dict) -> str:
-    tags = list(dict.fromkeys(["릴스", "고냥이", "고양이", "집사"] + TAGS.get(rec.get("category"), ["고양이상식"])))
-    return (rec["title"] + "\n\n🐱 고양이에 대한 모든 것 — 고냥이가 짧게, 매일\n팔로우하고 놓치지 마세요!\n\n"
+    smart = smart_text(rec)
+    if smart:
+        intro = f"🐱 {smart['intro']}"
+        tags = list(dict.fromkeys(["릴스", "고냥이"] + smart["tags"]))
+    else:
+        intro = "🐱 고양이에 대한 모든 것 — 고냥이가 짧게, 매일"
+        tags = list(dict.fromkeys(["릴스", "고냥이", "고양이", "집사"] + TAGS.get(rec.get("category"), ["고양이상식"])))
+    return (rec["title"] + "\n\n" + intro + "\n팔로우하고 놓치지 마세요!\n\n"
             "※ 일반적인 고양이 상식이며 수의사의 진단·치료를 대신하지 않습니다. 아픈 증상이 있으면 동물병원에 꼭 문의하세요.\n\n"
             + " ".join("#" + t for t in tags))
 
