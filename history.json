@@ -1079,5 +1079,63 @@
    "pixabay:331930",
    "pixabay:210522"
   ]
+ },
+ {
+  "date": "2026-12-05T23:21+09:00",
+  "slot": "evening",
+  "category": "behavior",
+  "topic": "고양이가 집사를 가만히 보며 눈을 천천히 깜빡이는 의외의 진짜 속마음",
+  "title": "고양이 눈 깜빡임 진짜 의미",
+  "file": "20261205_2321_evening_고양이_눈_깜빡임_진짜_의미.mp4",
+  "video_id": "akV9O6GrmBE",
+  "cta": "save",
+  "publish_at": "2026-12-06T18:00:00+09:00",
+  "clips": [
+   "pixabay:158589",
+   "pixabay:130141",
+   "pixabay:338042",
+   "pixabay:50457",
+   "pixabay:331921",
+   "pixabay:116582"
+  ]
+ },
+ {
+  "date": "2026-12-05T23:37+09:00",
+  "slot": "night",
+  "category": "trivia",
+  "topic": "고대 이집트인들이 고양이가 죽으면 온 가족이 '눈썹'을 싹 밀었던 의외의 반전 이유",
+  "title": "고양이 죽으면 눈썹 판 이집트인들의 진짜 이유",
+  "file": "20261205_2337_night_고양이_죽으면_눈썹_판_이집트인들의_진짜_이유.mp4",
+  "video_id": "p7AZIs0tSHQ",
+  "cta": "subscribe",
+  "publish_at": "2026-12-06T20:00:00+09:00",
+  "clips": [
+   "pixabay:61355",
+   "pixabay:145308",
+   "pixabay:336676",
+   "pixabay:188099",
+   "pixabay:147960",
+   "pixabay:235499",
+   "pixabay:339296"
+  ]
+ },
+ {
+  "date": "2026-12-05T23:50+09:00",
+  "slot": "late",
+  "category": "jipsa",
+  "topic": "집사 발이나 양말 냄새를 맡고 입을 떡 벌리는 고양이의 의외의 반전 이유",
+  "title": "고양이가 집사 발냄새 맡고 입 벌리는 진짜 이유",
+  "file": "20261205_2350_late_고양이가_집사_발냄새_맡고_입_벌리는_진짜_이유.mp4",
+  "video_id": "XIXCj5RWlQs",
+  "cta": "debate",
+  "publish_at": "2026-12-06T22:00:00+09:00",
+  "clips": [
+   "pixabay:174344",
+   "pixabay:114199",
+   "pixabay:210528",
+   "pixabay:32035",
+   "pixabay:9328",
+   "pixabay:30193"
+  ]
  }
 ]
