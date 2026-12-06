@@ -1157,5 +1157,66 @@
    "pixabay:204465",
    "pixabay:352162"
   ]
+ },
+ {
+  "date": "2026-12-06T23:13+09:00",
+  "slot": "evening",
+  "category": "health",
+  "topic": "고양이 턱 밑에 흑설탕 같은 검은 깨가 콕콕 박히는 의외의 반전 이유",
+  "title": "고양이 턱 밑 검은 깨의 의외의 정체",
+  "file": "20261206_2313_evening_고양이_턱_밑_검은_깨의_의외의_정체.mp4",
+  "video_id": "2BG10usIiG0",
+  "cta": "comment",
+  "publish_at": "2026-12-07T18:00:00+09:00",
+  "clips": [
+   "pixabay:334478",
+   "pixabay:4122",
+   "pixabay:3732",
+   "pixabay:210525",
+   "pixabay:119405",
+   "pixabay:226326",
+   "pixabay:227914",
+   "pixabay:788"
+  ]
+ },
+ {
+  "date": "2026-12-06T23:33+09:00",
+  "slot": "night",
+  "category": "danger",
+  "topic": "집에서 무심코 켜두는 '전자 모기향'이 고양이에게 치명적일 수 있는 의외의 반전 이유",
+  "title": "고양이 집 전자모기향 위험한 이유",
+  "file": "20261206_2333_night_고양이_집_전자모기향_위험한_이유.mp4",
+  "video_id": "KH4VG4QRF8o",
+  "cta": "subscribe",
+  "publish_at": "2026-12-07T20:00:00+09:00",
+  "clips": [
+   "pixabay:24574",
+   "pixabay:90198",
+   "pixabay:39848",
+   "pixabay:366210",
+   "pixabay:221208",
+   "pixabay:94787"
+  ]
+ },
+ {
+  "date": "2026-12-06T23:54+09:00",
+  "slot": "late",
+  "category": "breed",
+  "topic": "아비시니안 고양이가 유독 활발하고 사람을 따라다니며 '수다쟁이'가 되는 의외의 반전 이유",
+  "title": "아비시니안 고양이 수다쟁이 진짜 이유",
+  "file": "20261206_2354_late_아비시니안_고양이_수다쟁이_진짜_이유.mp4",
+  "video_id": "gu45i6gUOfA",
+  "cta": "comment",
+  "publish_at": "2026-12-07T22:00:00+09:00",
+  "clips": [
+   "pixabay-img:4917763",
+   "pixabay-img:4921503",
+   "pixabay-img:4915972",
+   "pixabay-img:5347790",
+   "pixabay:331928",
+   "pixabay-img:3027837",
+   "pixabay-img:4921224",
+   "pixabay-img:4915928"
+  ]
  }
 ]
