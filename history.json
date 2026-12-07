@@ -1238,5 +1238,64 @@
    "pixabay:30192",
    "pixabay:187915"
   ]
+ },
+ {
+  "date": "2026-12-07T23:33+09:00",
+  "slot": "evening",
+  "category": "jipsa",
+  "topic": "고양이와 이별 후 찾아오는 펫로스 증후군, 슬기롭게 극복하는 법",
+  "title": "펫로스 증후군 극복하는 슬기로운 방법",
+  "file": "20261207_2333_evening_펫로스_증후군_극복하는_슬기로운_방법.mp4",
+  "video_id": "cn_kecf9cW0",
+  "cta": "comment",
+  "idea": "펫로스 극복법",
+  "publish_at": "2026-12-08T18:00:00+09:00",
+  "clips": [
+   "pixabay:264362",
+   "pixabay:137704",
+   "pixabay:210527",
+   "pixabay:67397",
+   "pixabay:252779",
+   "pixabay:118223"
+  ]
+ },
+ {
+  "date": "2026-12-07T23:43+09:00",
+  "slot": "night",
+  "category": "danger",
+  "topic": "집에서 귤 까먹을 때 고양이에게 '귤 껍질' 냄새를 들이대면 절대로 안 되는 의외의 반전 이유",
+  "title": "고양이 귤 껍질 냄새 들이대면 안 되는 이유",
+  "file": "20261207_2343_night_고양이_귤_껍질_냄새_들이대면_안_되는_이유.mp4",
+  "video_id": "3lTv-QQe-Yg",
+  "cta": "subscribe_fun",
+  "publish_at": "2026-12-08T20:00:00+09:00",
+  "clips": [
+   "pixabay:17953",
+   "pixabay:228144",
+   "pixabay:362658",
+   "pixabay:206714",
+   "pixabay:210529",
+   "pixabay:230529",
+   "pixabay:142018"
+  ]
+ },
+ {
+  "date": "2026-12-07T23:59+09:00",
+  "slot": "late",
+  "category": "food",
+  "topic": "고양이가 밥을 다 먹고도 밥그릇 바닥을 싹싹 핥으며 더 달라고 조르는 의외의 반전 이유",
+  "title": "고양이 밥그릇 핥는 진짜 이유",
+  "file": "20261207_2359_late_고양이_밥그릇_핥는_진짜_이유.mp4",
+  "video_id": "DdOuXerOs6A",
+  "cta": "debate",
+  "publish_at": "2026-12-08T22:00:00+09:00",
+  "clips": [
+   "pixabay:164420",
+   "pixabay:3967",
+   "pixabay:65484",
+   "pixabay:116190",
+   "pixabay:30194",
+   "pixabay:141998"
+  ]
  }
 ]
