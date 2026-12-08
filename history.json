@@ -1317,5 +1317,62 @@
    "pixabay-img:5830643",
    "pixabay-img:6788375"
   ]
+ },
+ {
+  "date": "2026-12-08T23:27+09:00",
+  "slot": "evening",
+  "category": "health",
+  "topic": "고양이가 최근 들어 자면서 사람처럼 '콜콜' 코를 골기 시작한 의외의 반전 이유",
+  "title": "고양이 코골이 갑자기 시작된 진짜 이유",
+  "file": "20261208_2327_evening_고양이_코골이_갑자기_시작된_진짜_이유.mp4",
+  "video_id": "ywuJnaQd-Mo",
+  "cta": "comment",
+  "publish_at": "2026-12-09T18:00:00+09:00",
+  "clips": [
+   "pixabay:76496",
+   "pixabay:227103",
+   "pixabay:244598",
+   "pixabay:32881",
+   "pixabay:117426",
+   "pixabay:125767"
+  ]
+ },
+ {
+  "date": "2026-12-08T23:35+09:00",
+  "slot": "night",
+  "category": "behavior",
+  "topic": "기분 좋게 골골송을 부르며 쓰다듬을 받던 고양이가 갑자기 집사 손을 앙! 무는 의외의 반전 속마음",
+  "title": "고양이 쓰다듬다 물림 무는 진짜 이유",
+  "file": "20261208_2335_night_고양이_쓰다듬다_물림_무는_진짜_이유.mp4",
+  "video_id": "KJ1y5ji3g3M",
+  "cta": "subscribe",
+  "publish_at": "2026-12-09T20:00:00+09:00",
+  "clips": [
+   "pixabay:384253",
+   "pixabay:206718",
+   "pixabay:348221",
+   "pixabay:243693",
+   "pixabay:240282",
+   "pixabay:34993"
+  ]
+ },
+ {
+  "date": "2026-12-08T23:42+09:00",
+  "slot": "late",
+  "category": "jipsa",
+  "topic": "집사가 화장실만 가면 굳이 문 앞까지 따라와 망을 보는 고양이의 의외의 반전 속마음",
+  "title": "고양이가 화장실 문 앞을 지키는 진짜 이유",
+  "file": "20261208_2342_late_고양이가_화장실_문_앞을_지키는_진짜_이유.mp4",
+  "video_id": "IsvlPZsYHpc",
+  "cta": "debate",
+  "publish_at": "2026-12-09T22:00:00+09:00",
+  "clips": [
+   "pixabay:210518",
+   "pixabay:237345",
+   "pixabay:278728",
+   "pixabay:317861",
+   "pixabay:384258",
+   "pixabay:41340"
+  ]
  }
 ]
