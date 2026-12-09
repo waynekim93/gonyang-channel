@@ -1393,5 +1393,63 @@
    "pixabay:248834",
    "pixabay:51824"
   ]
+ },
+ {
+  "date": "2026-12-10T00:07+09:00",
+  "slot": "evening",
+  "category": "breed",
+  "topic": "삼색 고양이의 99%가 전부 '암컷'일 수밖에 없는 신비로운 유전적 반전 비밀",
+  "title": "삼색 고양이 암컷이 99퍼센트인 진짜 이유",
+  "file": "20261210_0007_evening_삼색_고양이_암컷이_99퍼센트인_진짜_이유.mp4",
+  "video_id": "m-dfHOoIZWQ",
+  "cta": "subscribe_fun",
+  "publish_at": "2026-12-10T18:00:00+09:00",
+  "clips": [
+   "pixabay:47548",
+   "pixabay:381765",
+   "pixabay:63025",
+   "pixabay:361345",
+   "pixabay:85463",
+   "pixabay:363702",
+   "pixabay:78154"
+  ]
+ },
+ {
+  "date": "2026-12-10T00:21+09:00",
+  "slot": "night",
+  "category": "care",
+  "topic": "비싼 캣타워 사줬더니 정작 텅 빈 '택배 박스'에만 쏙 들어가는 고양이의 의외의 반전 이유",
+  "title": "고양이 택배박스 좋아하는 진짜 이유",
+  "file": "20261210_0021_night_고양이_택배박스_좋아하는_진짜_이유.mp4",
+  "video_id": "nlf2MGH_wvQ",
+  "cta": "comment",
+  "publish_at": "2026-12-10T20:00:00+09:00",
+  "clips": [
+   "pixabay:94580",
+   "pixabay:95537",
+   "pixabay:59039",
+   "pixabay:78066",
+   "pixabay:95076",
+   "pixabay:46231"
+  ]
+ },
+ {
+  "date": "2026-12-10T00:38+09:00",
+  "slot": "late",
+  "category": "trivia",
+  "topic": "고양이 귀 옆에 찢어진 상처처럼 쏙 파여 있는 '작은 주머니'의 신비로운 반전 비밀",
+  "title": "고양이 귀 찢어진 틈의 정체",
+  "file": "20261210_0038_late_고양이_귀_찢어진_틈의_정체.mp4",
+  "video_id": "0mxFPrEvnvc",
+  "cta": "subscribe_fun",
+  "publish_at": "2026-12-10T22:00:00+09:00",
+  "clips": [
+   "pixabay:297710",
+   "pixabay:297384",
+   "pixabay:94319",
+   "pixabay:28282",
+   "pixabay:30196",
+   "pixabay:156357"
+  ]
  }
 ]
