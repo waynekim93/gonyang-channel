@@ -1471,5 +1471,64 @@
    "pixabay:28630",
    "pixabay:161128"
   ]
+ },
+ {
+  "date": "2026-12-10T23:59+09:00",
+  "slot": "evening",
+  "category": "food",
+  "topic": "고양이 물그릇을 밥그릇 바로 옆에 두면 물을 잘 안 마시는 의외의 반전 이유",
+  "title": "고양이 물그릇 밥그릇 위치의 비밀",
+  "file": "20261210_2359_evening_고양이_물그릇_밥그릇_위치의_비밀.mp4",
+  "video_id": "au1B9YRg5dU",
+  "cta": "subscribe_fun",
+  "publish_at": "2026-12-11T18:00:00+09:00",
+  "clips": [
+   "pixabay:218645",
+   "pixabay:2360",
+   "pixabay:46164",
+   "pixabay:6032",
+   "pixabay:384107",
+   "pixabay:132002"
+  ]
+ },
+ {
+  "date": "2026-12-11T00:08+09:00",
+  "slot": "night",
+  "category": "care",
+  "topic": "새 고양이를 집에 처음 데려온 날, 절대로 먼저 안아주거나 아는 척하면 안 되는 의외의 반전 이유",
+  "title": "고양이 첫날 특히 조심해야 하는 행동",
+  "file": "20261211_0008_night_고양이_첫날_특히_조심해야_하는_행동.mp4",
+  "video_id": "Va9amDN8y6k",
+  "cta": "debate",
+  "publish_at": "2026-12-11T20:00:00+09:00",
+  "clips": [
+   "pixabay:239049",
+   "pixabay:3316",
+   "pixabay:232739",
+   "pixabay:78155",
+   "pixabay:217508",
+   "pixabay:259854",
+   "pixabay:248858",
+   "pixabay:148632"
+  ]
+ },
+ {
+  "date": "2026-12-11T00:13+09:00",
+  "slot": "late",
+  "category": "jipsa",
+  "topic": "집사가 노트북이나 책을 펴기만 하면 굳이 그 위를 차지하고 눕는 의외의 반전 속마음",
+  "title": "고양이가 노트북 위에 눕는 진짜 이유",
+  "file": "20261211_0013_late_고양이가_노트북_위에_눕는_진짜_이유.mp4",
+  "video_id": "aNNEFtDZ2fM",
+  "cta": "comment",
+  "publish_at": "2026-12-11T22:00:00+09:00",
+  "clips": [
+   "pixabay:375460",
+   "pixabay:312826",
+   "pixabay:127590",
+   "pixabay:142738",
+   "pixabay:370573",
+   "pixabay:248575"
+  ]
  }
 ]
