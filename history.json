@@ -1549,5 +1549,62 @@
    "pixabay:297385",
    "pixabay:182228"
   ]
+ },
+ {
+  "date": "2026-12-11T23:57+09:00",
+  "slot": "evening",
+  "category": "food",
+  "topic": "고양이 밥그릇에 사료가 남아 있는데도 배고프다고 우는 의외의 반전 이유",
+  "title": "고양이 사료 남기고 우는 이유",
+  "file": "20261211_2357_evening_고양이_사료_남기고_우는_이유.mp4",
+  "video_id": "tzWRR46ViKQ",
+  "cta": "subscribe",
+  "publish_at": "2026-12-12T18:00:00+09:00",
+  "clips": [
+   "pixabay:178914",
+   "pixabay:85470",
+   "pixabay:44987",
+   "pixabay:189530",
+   "pixabay:95542",
+   "pixabay:50455"
+  ]
+ },
+ {
+  "date": "2026-12-12T00:03+09:00",
+  "slot": "night",
+  "category": "trivia",
+  "topic": "고양이가 원래는 '생선'을 좋아하지 않았다는 의외의 역사적 반전 비밀",
+  "title": "고양이 생선 좋아하는 진짜 이유",
+  "file": "20261212_0003_night_고양이_생선_좋아하는_진짜_이유.mp4",
+  "video_id": "7lwK7FcUPYg",
+  "cta": "none",
+  "publish_at": "2026-12-12T20:00:00+09:00",
+  "clips": [
+   "pixabay:255902",
+   "pixabay:70854",
+   "pixabay:357385",
+   "pixabay:206725",
+   "pixabay:18332",
+   "pixabay:180675"
+  ]
+ },
+ {
+  "date": "2026-12-12T00:10+09:00",
+  "slot": "late",
+  "category": "danger",
+  "topic": "고양이가 바닥에 떨어진 '머리끈'이나 '실'을 절대 뱉지 못하고 삼켜버리는 의외의 반전 이유",
+  "title": "고양이 실 삼키는 진짜 이유",
+  "file": "20261212_0010_late_고양이_실_삼키는_진짜_이유.mp4",
+  "video_id": "MHlk2_9cUzE",
+  "cta": "debate",
+  "publish_at": "2026-12-12T22:00:00+09:00",
+  "clips": [
+   "pixabay:246103",
+   "pixabay:243736",
+   "pixabay:94323",
+   "pixabay:206722",
+   "pixabay:78156",
+   "pixabay:361371"
+  ]
  }
 ]
