@@ -1625,5 +1625,64 @@
    "pixabay:100169",
    "pixabay:361338"
   ]
+ },
+ {
+  "date": "2026-12-12T23:32+09:00",
+  "slot": "evening",
+  "category": "breed",
+  "topic": "한국에서 제일 흔한 '고등어 태비'가 사실 모든 고양이의 위대한 '원조 조상'인 의외의 반전 이유",
+  "title": "고양이 고등어 태비가 원조 조상인 이유",
+  "file": "20261212_2332_evening_고양이_고등어_태비가_원조_조상인_이유.mp4",
+  "video_id": "zuv3O_oXdxI",
+  "cta": "debate",
+  "publish_at": "2026-12-13T18:00:00+09:00",
+  "clips": [
+   "pixabay:118399",
+   "pixabay:12597",
+   "pixabay:210530",
+   "pixabay:328051",
+   "pixabay:191956",
+   "pixabay:200620"
+  ]
+ },
+ {
+  "date": "2026-12-12T23:40+09:00",
+  "slot": "night",
+  "category": "food",
+  "topic": "고양이가 제 물그릇 놔두고 집사 머그컵 물만 뺏어 마시는 의외의 반전 속마음",
+  "title": "고양이가 집사 컵 물만 뺏어 마시는 이유",
+  "file": "20261212_2340_night_고양이가_집사_컵_물만_뺏어_마시는_이유.mp4",
+  "video_id": "j4jVSdtd45Q",
+  "cta": "subscribe",
+  "publish_at": "2026-12-13T20:00:00+09:00",
+  "clips": [
+   "pixabay:251646",
+   "pixabay:22712",
+   "pixabay:200622",
+   "pixabay:125769",
+   "pixabay:130837",
+   "pixabay:318223",
+   "pixabay:113540"
+  ]
+ },
+ {
+  "date": "2026-12-12T23:47+09:00",
+  "slot": "late",
+  "category": "breed",
+  "topic": "겨울만 되면 샴 고양이의 털 색깔이 점점 까맣게 변하는 의외의 신비로운 비밀",
+  "title": "샴 고양이 털 색이 겨울에 까매지는 비밀",
+  "file": "20261212_2347_late_샴_고양이_털_색이_겨울에_까매지는_비밀.mp4",
+  "video_id": "1DM_BdwQkFc",
+  "cta": "debate",
+  "publish_at": "2026-12-13T22:00:00+09:00",
+  "clips": [
+   "pixabay-img:1234968",
+   "pixabay-img:2766253",
+   "pixabay-img:1598126",
+   "pixabay-img:2332475",
+   "pixabay-img:1482287",
+   "pixabay-img:5320572",
+   "pixabay-img:2529563"
+  ]
  }
 ]
