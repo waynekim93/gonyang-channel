@@ -1703,5 +1703,62 @@
    "pixabay:366203",
    "pixabay:191661"
   ]
+ },
+ {
+  "date": "2026-12-13T23:34+09:00",
+  "slot": "evening",
+  "category": "food",
+  "topic": "고양이가 사료를 오도독 씹지 않고 그냥 꿀꺽 삼키는 의외의 반전 이유",
+  "title": "고양이 사료 꿀꺽 삼키는 진짜 이유",
+  "file": "20261213_2334_evening_고양이_사료_꿀꺽_삼키는_진짜_이유.mp4",
+  "video_id": "8gSZ9qlqdb0",
+  "cta": "subscribe",
+  "publish_at": "2026-12-14T18:00:00+09:00",
+  "clips": [
+   "pixabay:210507",
+   "pixabay:301720",
+   "pixabay:39889",
+   "pixabay:3695",
+   "pixabay:187920",
+   "pixabay:172150"
+  ]
+ },
+ {
+  "date": "2026-12-13T23:45+09:00",
+  "slot": "night",
+  "category": "danger",
+  "topic": "집에 무심코 놓아둔 '디퓨저' 하나가 고양이에게 치명적인 독이 될 수 있는 의외의 반전 이유",
+  "title": "고양이 디퓨저 두면 위험한 진짜 이유",
+  "file": "20261213_2345_night_고양이_디퓨저_두면_위험한_진짜_이유.mp4",
+  "video_id": "nEsI4_qNhs4",
+  "cta": "debate",
+  "publish_at": "2026-12-14T20:00:00+09:00",
+  "clips": [
+   "pixabay:366209",
+   "pixabay:70679",
+   "pixabay:293417",
+   "pixabay:348309",
+   "pixabay:184925",
+   "pixabay:308348"
+  ]
+ },
+ {
+  "date": "2026-12-13T23:54+09:00",
+  "slot": "late",
+  "category": "trivia",
+  "topic": "고양이가 목욕을 극도로 질색하고 물을 무서워하는 의외의 역사적 반전 이유",
+  "title": "고양이 목욕 극도로 싫어하는 반전 이유",
+  "file": "20261213_2354_late_고양이_목욕_극도로_싫어하는_반전_이유.mp4",
+  "video_id": "1oxsuW-qzhc",
+  "cta": "subscribe_fun",
+  "publish_at": "2026-12-14T22:00:00+09:00",
+  "clips": [
+   "pixabay:217509",
+   "pixabay:387990",
+   "pixabay:141714",
+   "pixabay:178740",
+   "pixabay:206720",
+   "pixabay:149507"
+  ]
  }
 ]
