@@ -1779,5 +1779,62 @@
    "pixabay:65438",
    "pixabay:65437"
   ]
+ },
+ {
+  "date": "2026-12-15T00:04+09:00",
+  "slot": "evening",
+  "category": "food",
+  "topic": "고양이가 밥을 먹다가 말고 갑자기 뒤돌아서 멀리 가버리는 의외의 반전 속마음",
+  "title": "고양이 밥 먹다 도망치는 의외의 이유",
+  "file": "20261215_0004_evening_고양이_밥_먹다_도망치는_의외의_이유.mp4",
+  "video_id": "wQMXTXK_wQQ",
+  "cta": "subscribe",
+  "publish_at": "2026-12-15T18:00:00+09:00",
+  "clips": [
+   "pixabay:53076",
+   "pixabay:141630",
+   "pixabay:46226",
+   "pixabay:4917",
+   "pixabay:64547",
+   "pixabay:85461"
+  ]
+ },
+ {
+  "date": "2026-12-15T00:17+09:00",
+  "slot": "night",
+  "category": "jipsa",
+  "topic": "집사가 빨래해서 깔끔하게 개어놓은 옷 위에 고양이가 굳이 올라가 눕는 의외의 반전 이유",
+  "title": "고양이가 빨래 위에 눕는 진짜 이유",
+  "file": "20261215_0017_night_고양이가_빨래_위에_눕는_진짜_이유.mp4",
+  "video_id": "yJxz1YJOuBo",
+  "cta": "debate",
+  "publish_at": "2026-12-15T20:00:00+09:00",
+  "clips": [
+   "pixabay:379433",
+   "pixabay:123441",
+   "pixabay:38224",
+   "pixabay:342209",
+   "pixabay:384096",
+   "pixabay:65123"
+  ]
+ },
+ {
+  "date": "2026-12-15T00:33+09:00",
+  "slot": "late",
+  "category": "trivia",
+  "topic": "고양이가 밥을 먹을 때 유독 '아작아작' 소리를 내지 않고 삼키거나 캔만 밝히는 의외의 반전 역사",
+  "title": "고양이 사료 씹지 않고 삼키는 진짜 이유",
+  "file": "20261215_0033_late_고양이_사료_씹지_않고_삼키는_진짜_이유.mp4",
+  "video_id": "bxkxCK0X_F8",
+  "cta": "comment",
+  "publish_at": "2026-12-15T22:00:00+09:00",
+  "clips": [
+   "pixabay:85467",
+   "pixabay:182225",
+   "pixabay:80886",
+   "pixabay:94092",
+   "pixabay:130139",
+   "pixabay:170617"
+  ]
  }
 ]
