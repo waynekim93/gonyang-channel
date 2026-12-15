@@ -1856,5 +1856,61 @@
    "pixabay:85464",
    "pixabay:168347"
   ]
+ },
+ {
+  "date": "2026-12-16T00:07+09:00",
+  "slot": "evening",
+  "category": "jipsa",
+  "topic": "고양이가 집사가 화장실에서 볼일을 볼 때 밖에서 문을 긁으며 애절하게 우는 의외의 반전 속마음",
+  "title": "고양이가 화장실 앞에서 우는 진짜 이유",
+  "file": "20261216_0007_evening_고양이가_화장실_앞에서_우는_진짜_이유.mp4",
+  "video_id": "O7Q6i9SHxtM",
+  "cta": "subscribe_fun",
+  "publish_at": "2026-12-16T18:00:00+09:00",
+  "clips": [
+   "pixabay:11285",
+   "pixabay:379436",
+   "pixabay:368178",
+   "pixabay:379437",
+   "pixabay:210510",
+   "pixabay:2879",
+   "pixabay:35727"
+  ]
+ },
+ {
+  "date": "2026-12-16T00:20+09:00",
+  "slot": "night",
+  "category": "behavior",
+  "topic": "고양이가 골골송을 부를 때 기분이 좋은 게 아닐 수도 있는 의외의 반전 이유",
+  "title": "고양이가 골골송을 부를 때 기분이 좋은 게 아닐 수도 있는 이유",
+  "file": "20261216_0020_night_고양이가_골골송을_부를_때_기분이_좋은_게_아닐_수도_있는_이유.mp4",
+  "video_id": "7kgi_VfFw9U",
+  "cta": "comment",
+  "publish_at": "2026-12-16T20:00:00+09:00",
+  "clips": [
+   "pixabay:241180",
+   "pixabay:389650",
+   "pixabay:39013",
+   "pixabay:366204",
+   "pixabay:168345",
+   "pixabay:375424"
+  ]
+ },
+ {
+  "date": "2026-12-16T00:31+09:00",
+  "slot": "late",
+  "category": "trivia",
+  "topic": "고양이가 밥을 먹을 때 수염이 그릇에 닿는 것을 유독 싫어하는 의외의 반전 이유",
+  "title": "고양이가 밥을 남기는 진짜 이유",
+  "file": "20261216_0031_late_고양이가_밥을_남기는_진짜_이유.mp4",
+  "video_id": "UwSsT5cVBZo",
+  "cta": "none",
+  "publish_at": "2026-12-16T22:00:00+09:00",
+  "clips": [
+   "pixabay:133587",
+   "pixabay:158946",
+   "pixabay:319742",
+   "pixabay:4916"
+  ]
  }
 ]
