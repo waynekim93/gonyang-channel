@@ -1931,5 +1931,62 @@
    "pixabay:35733",
    "pixabay:375777"
   ]
+ },
+ {
+  "date": "2026-12-16T23:09+09:00",
+  "slot": "evening",
+  "category": "trivia",
+  "topic": "고양이가 집사가 자기 이름을 부르는 걸 다 알아들으면서도 못 들은 척 무시하는 의외의 반전 이유",
+  "title": "고양이가 이름 불러도 무시하는 이유",
+  "file": "20261216_2309_evening_고양이가_이름_불러도_무시하는_이유.mp4",
+  "video_id": "lOWKf7Hi1ys",
+  "cta": "none",
+  "publish_at": "2026-12-17T18:00:00+09:00",
+  "clips": [
+   "pixabay:226630",
+   "pixabay:38085",
+   "pixabay:110759",
+   "pixabay:150872",
+   "pixabay:39009",
+   "pixabay:384664"
+  ]
+ },
+ {
+  "date": "2026-12-16T23:24+09:00",
+  "slot": "night",
+  "category": "behavior",
+  "topic": "고양이가 꼬리를 바짝 세우고 끝부분만 살짝 꺾는 의외의 진짜 속마음",
+  "title": "고양이가 꼬리를 세우고 끝만 꺾는 진짜 이유",
+  "file": "20261216_2324_night_고양이가_꼬리를_세우고_끝만_꺾는_진짜_이유.mp4",
+  "video_id": "bKNzWfLBJKE",
+  "cta": "subscribe",
+  "publish_at": "2026-12-17T20:00:00+09:00",
+  "clips": [
+   "pixabay:132299",
+   "pixabay:370355",
+   "pixabay:90199",
+   "pixabay:395467",
+   "pixabay:12755",
+   "pixabay:67978"
+  ]
+ },
+ {
+  "date": "2026-12-16T23:41+09:00",
+  "slot": "late",
+  "category": "care",
+  "topic": "병원 다녀온 고양이를 집에 남은 냥이가 적으로 취급하며 하악질하는 의외의 반전 이유",
+  "title": "병원 다녀온 고양이를 적으로 오해하는 진짜 이유",
+  "file": "20261216_2341_late_병원_다녀온_고양이를_적으로_오해하는_진짜_이유.mp4",
+  "video_id": "K_b1V_tD5WQ",
+  "cta": "subscribe_fun",
+  "publish_at": "2026-12-17T22:00:00+09:00",
+  "clips": [
+   "pixabay:3092",
+   "pixabay:377859",
+   "pixabay:46230",
+   "pixabay:381407",
+   "pixabay:278894",
+   "pixabay:130863"
+  ]
  }
 ]
