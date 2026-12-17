@@ -2007,5 +2007,62 @@
    "pixabay:95540",
    "pixabay:33125"
   ]
+ },
+ {
+  "date": "2026-12-17T23:07+09:00",
+  "slot": "evening",
+  "category": "food",
+  "topic": "고양이 사료를 더 신선하게 보관하려고 '냉장고'에 넣으면 절대로 안 되는 의외의 반전 이유",
+  "title": "고양이 사료 냉장고 보관이 안 좋은 이유",
+  "file": "20261217_2307_evening_고양이_사료_냉장고_보관이_안_좋은_이유.mp4",
+  "video_id": "J33FRMbyVuI",
+  "cta": "none",
+  "publish_at": "2026-12-18T18:00:00+09:00",
+  "clips": [
+   "pixabay:291628",
+   "pixabay:305734",
+   "pixabay:16230",
+   "pixabay:95538",
+   "pixabay:37131",
+   "pixabay:18284"
+  ]
+ },
+ {
+  "date": "2026-12-17T23:19+09:00",
+  "slot": "night",
+  "category": "jipsa",
+  "topic": "집사가 전화 통화만 시작하면 옆에 와서 시끄럽게 '야옹' 우는 고양이의 의외의 반전 속마음",
+  "title": "고양이 전화 통화할 때 울어대는 진짜 이유",
+  "file": "20261217_2319_night_고양이_전화_통화할_때_울어대는_진짜_이유.mp4",
+  "video_id": "4LircEEACqs",
+  "cta": "comment",
+  "publish_at": "2026-12-18T20:00:00+09:00",
+  "clips": [
+   "pixabay:206588",
+   "pixabay:94093",
+   "pixabay:80680",
+   "pixabay:210511",
+   "pixabay:180817",
+   "pixabay:201458"
+  ]
+ },
+ {
+  "date": "2026-12-17T23:31+09:00",
+  "slot": "late",
+  "category": "care",
+  "topic": "고양이 화장실에 냄새 막는 '뚜껑'을 씌우면 냥이가 극도로 질색하는 의외의 반전 이유",
+  "title": "고양이 화장실 뚜껑 덮으면 안 되는 이유",
+  "file": "20261217_2331_late_고양이_화장실_뚜껑_덮으면_안_되는_이유.mp4",
+  "video_id": "CKZDaV2gZGU",
+  "cta": "subscribe_fun",
+  "publish_at": "2026-12-18T22:00:00+09:00",
+  "clips": [
+   "pixabay:217393",
+   "pixabay:375776",
+   "pixabay:83808",
+   "pixabay:3740",
+   "pixabay:95541",
+   "pixabay:78136"
+  ]
  }
 ]
