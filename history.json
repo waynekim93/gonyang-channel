@@ -2233,5 +2233,63 @@
    "pixabay:104467",
    "pixabay:98654"
   ]
+ },
+ {
+  "date": "2026-12-20T23:05+09:00",
+  "slot": "evening",
+  "category": "behavior",
+  "topic": "고양이가 앞발로 바닥을 긁거나 모래로 밥그릇을 덮으려 하는 의외의 반전 속마음",
+  "title": "고양이가 밥그릇을 긁는 진짜 이유",
+  "file": "20261220_2305_evening_고양이가_밥그릇을_긁는_진짜_이유.mp4",
+  "video_id": "4fBrWivg2gc",
+  "cta": "subscribe",
+  "publish_at": "2026-12-21T18:00:00+09:00",
+  "clips": [
+   "pixabay:4216",
+   "pixabay:32033",
+   "pixabay:32034",
+   "pixabay:138220",
+   "pixabay:277120"
+  ]
+ },
+ {
+  "date": "2026-12-20T23:13+09:00",
+  "slot": "night",
+  "category": "danger",
+  "topic": "집사가 몸에 무심코 붙인 '파스'를 고양이가 핥으면 절대로 안 되는 의외의 반전 이유",
+  "title": "고양이 파스 핥으면 위험한 반전 이유",
+  "file": "20261220_2313_night_고양이_파스_핥으면_위험한_반전_이유.mp4",
+  "video_id": "W0LMK_bX_rc",
+  "cta": "comment",
+  "publish_at": "2026-12-21T20:00:00+09:00",
+  "clips": [
+   "pixabay:133585",
+   "pixabay:142391",
+   "pixabay:15911",
+   "pixabay:154294",
+   "pixabay:331152",
+   "pixabay:364742"
+  ]
+ },
+ {
+  "date": "2026-12-20T23:24+09:00",
+  "slot": "late",
+  "category": "behavior",
+  "topic": "고양이가 앞발로 꾹꾹이를 하다가 갑자기 집사를 앙 물어버리는 의외의 반전 속마음",
+  "title": "고양이가 꾹꾹이 하다가 무는 진짜 이유",
+  "file": "20261220_2324_late_고양이가_꾹꾹이_하다가_무는_진짜_이유.mp4",
+  "video_id": "To1LD_UeGKM",
+  "cta": "debate",
+  "publish_at": "2026-12-21T22:00:00+09:00",
+  "clips": [
+   "pixabay:78165",
+   "pixabay:337625",
+   "pixabay:310094",
+   "pixabay:132065",
+   "pixabay:223549",
+   "pixabay:125485",
+   "pixabay:337180",
+   "pixabay:95077"
+  ]
  }
 ]
