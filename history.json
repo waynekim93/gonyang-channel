@@ -2310,5 +2310,61 @@
    "pixabay:234045",
    "pixabay:182227"
   ]
+ },
+ {
+  "date": "2026-12-22T05:02+09:00",
+  "slot": "evening",
+  "category": "behavior",
+  "topic": "고양이가 식빵을 굽듯 앞발을 싹 감추고 앉아 있는 의외의 반전 속마음",
+  "title": "고양이가 앞발을 감추고 앉는 진짜 이유",
+  "file": "20261222_0502_evening_고양이가_앞발을_감추고_앉는_진짜_이유.mp4",
+  "video_id": "Ay2GbBdjEIc",
+  "cta": "comment",
+  "publish_at": "2026-12-22T18:00:00+09:00",
+  "clips": [
+   "pixabay:26451",
+   "pixabay:187902",
+   "pixabay:15336",
+   "pixabay:130499",
+   "pixabay:1297",
+   "pixabay:161726"
+  ]
+ },
+ {
+  "date": "2026-12-22T05:15+09:00",
+  "slot": "night",
+  "category": "food",
+  "topic": "고양이에게 짜먹는 간식을 봉지째 바로 입에 대주면 절대로 안 되는 의외의 반전 이유",
+  "title": "고양이에게 짜먹는 간식 봉지째 주면 안 되는 이유",
+  "file": "20261222_0515_night_고양이에게_짜먹는_간식_봉지째_주면_안_되는_이유.mp4",
+  "video_id": "w6jg2fWy7MY",
+  "cta": "subscribe_fun",
+  "publish_at": "2026-12-22T20:00:00+09:00",
+  "clips": [
+   "pixabay:39012",
+   "pixabay:243060",
+   "pixabay:28197",
+   "pixabay:131163",
+   "pixabay:90984"
+  ]
+ },
+ {
+  "date": "2026-12-22T05:23+09:00",
+  "slot": "late",
+  "category": "jipsa",
+  "topic": "밤마다 집사가 침대에 눕기만 하면 꼭 다리 사이에 쏙 들어와 잠드는 고양이의 의외의 반전 속마음",
+  "title": "고양이가 다리 사이에서 자는 반전 속마음",
+  "file": "20261222_0523_late_고양이가_다리_사이에서_자는_반전_속마음.mp4",
+  "video_id": "_PnfAhSVuIU",
+  "cta": "subscribe",
+  "publish_at": "2026-12-22T22:00:00+09:00",
+  "clips": [
+   "pixabay:390768",
+   "pixabay:210523",
+   "pixabay:149552",
+   "pixabay:365024",
+   "pixabay:176410",
+   "pixabay:236681"
+  ]
  }
 ]
