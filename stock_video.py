@@ -17,7 +17,7 @@ from settings import BASE, load_env
 
 CACHE = BASE / "cache"
 HISTORY = BASE / "history.json"
-RECENT_VIDEOS = 90  # 최근 이만큼의 영상(약 한 달)에 쓴 클립은 제외
+RECENT_VIDEOS = 180  # 최근 이만큼의 영상(하루 3편 기준 약 두 달)에 쓴 클립은 제외 (12/22: 90→180, 재사용 클립 많은 영상이 조회수 낮음)
 PICKED: list[str] = []  # 이번 영상에서 고른 클립 → autopilot이 history에 기록 (take_picked)
 ANIM_MAX = 2            # 한 영상에 애니메이션·일러스트 장면은 최대 이만큼 (스타일이 어색하게 섞이지 않게)
 ANIM_USED = [0]

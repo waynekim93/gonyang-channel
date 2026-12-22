@@ -82,18 +82,28 @@ CATEGORIES = {
               FORMAT + "'아, 이거 우리 집 얘기다!' 싶은 공감과 웃음 위주. 고양이를 깎아내리거나 집사를 비하하지 말고 따뜻하게.",
               "웃음기 섞인 친근한 말투로 리듬감 있게",
               ["집사", "집사일상", "고양이일상", "냥이"], "재미"),
+    # 12/22 사장님: 주제 안에서 상식 · 퀴즈 콘텐츠 더 많이
+    "quiz": ("고양이 상식 퀴즈 — 집사도 헷갈리는 고양이 상식 하나를 퀴즈로 (예: 고양이 수염은 몇 개? · 고양이가 단맛을 느낄까? · 고양이 발바닥에서 땀이 날까?)",
+             "이 영상은 퀴즈 형식 (위 '핵심 3가지' 구성 대신): 첫 문장은 질문 하나를 또렷하게, "
+             "둘째 문장은 '3초 안에 맞혀 보세요!'처럼 생각할 틈, 그다음 정답을 한 문장으로 시원하게 공개, "
+             "이어서 이유 · 덧붙일 신기한 사실 1~2개, 마지막 두 문장은 한 줄 정리 + 아래 (마무리) 지시. "
+             "널리 확인된 사실만, 애매한 건 문제로 내지 말 것. 문장은 짧게, 전체 6~7문장. "
+             "제목은 '고양이'를 맨 앞에 둔 질문형 (예: '고양이는 단맛을 느낄 수 있을까?'). 진단 · 치료 단정 금지.",
+             "퀴즈 진행자처럼 밝고 궁금하게, 정답에서 신나게",
+             ["고양이퀴즈", "고양이상식", "집사", "냥이"], "재미"),
 }
 LABELS = {"behavior": "행동·속마음", "health": "건강·이상신호", "food": "사료·간식", "care": "초보집사·돌봄",
-          "breed": "품종·성격", "danger": "위험한 것·안전", "trivia": "고양이 잡학", "jipsa": "집사의 세계"}
+          "breed": "품종·성격", "danger": "위험한 것·안전", "trivia": "고양이 잡학", "jipsa": "집사의 세계",
+          "quiz": "냥이 퀴즈"}
 SLOTS = {
     "noon": ("점심 12시. 점심시간에 잠깐 쉬며 가볍게 보는 사람들",
-             {"behavior": 3, "health": 1, "food": 1, "care": 1, "breed": 2, "danger": 1, "trivia": 3, "jipsa": 3}),
+             {"behavior": 3, "health": 1, "food": 1, "care": 1, "breed": 3, "danger": 1, "trivia": 3, "jipsa": 2, "quiz": 3}),
     "evening": ("저녁 6시. 퇴근길에 우리 냥이 생각하며 보는 집사들",
-                {"behavior": 3, "health": 3, "food": 2, "care": 2, "breed": 2, "danger": 2, "trivia": 1, "jipsa": 2}),
+                {"behavior": 3, "health": 2, "food": 2, "care": 2, "breed": 3, "danger": 1, "trivia": 2, "jipsa": 2, "quiz": 2}),
     "night": ("저녁 8시. 저녁 먹고 집에서 냥이와 함께 쉬며 보는 집사들",
               {"behavior": 3, "health": 2, "food": 2, "care": 2, "breed": 2, "danger": 2, "trivia": 2, "jipsa": 2}),
     "late": ("밤 10시. 하루를 마무리하며 냥이와 함께 여유 있게 보는 집사들",
-             {"behavior": 3, "health": 2, "food": 1, "care": 1, "breed": 2, "danger": 1, "trivia": 3, "jipsa": 3}),
+             {"behavior": 3, "health": 2, "food": 1, "care": 1, "breed": 3, "danger": 1, "trivia": 3, "jipsa": 2, "quiz": 3}),
 }
 BASE_TAGS = ["고양이", "고양이상식", "집사", "냥이", "고양이행동", "고냥이", "Shorts"]
 SUBSCRIBE = "https://www.youtube.com/@gonyangcat?sub_confirmation=1"
@@ -163,6 +173,33 @@ def pending_slots(now: datetime, history: list[dict]) -> list[tuple[str, datetim
     return [(slot, at) for i, (slot, at) in enumerate(todo) if at - now > LEAD * (i + 1)]
 
 
+_TOP: list[str] | None = None
+
+
+def top_titles(history: list[dict], n: int = 8) -> list[str]:
+    """최근 공개 영상 중 조회수 상위 n개 제목 — 주제 고를 때 '이런 방향' 참고용 (한 번 실행에 한 번만 조회).
+    못 가져오면 빈 목록 (제작은 그대로 진행)."""
+    global _TOP
+    if _TOP is not None:
+        return _TOP
+    _TOP = []
+    try:
+        from googleapiclient.discovery import build
+        from youtube_uploader import get_credentials
+        vids = [h for h in history[-150:] if h.get("video_id") and h.get("category") != "play"]
+        yt = build("youtube", "v3", credentials=get_credentials(CHANNEL))
+        views = {}
+        ids = [h["video_id"] for h in vids]
+        for i in range(0, len(ids), 50):
+            for it in yt.videos().list(part="statistics", id=",".join(ids[i:i + 50])).execute().get("items", []):
+                views[it["id"]] = int(it["statistics"].get("viewCount", 0))
+        vids = sorted((h for h in vids if views.get(h["video_id"])), key=lambda h: views[h["video_id"]], reverse=True)
+        _TOP = [f"{h['title']} (조회수 {views[h['video_id']]:,})" for h in vids[:n]]
+    except Exception as e:
+        print(f"  (잘 된 영상 목록 못 가져옴 — 없이 진행: {str(e)[:120]})")
+    return _TOP
+
+
 def run_once(slot: str, topic: str | None, upload: bool, privacy: str, category: str | None = None,
              publish_at: datetime | None = None) -> dict:
     from ideas import next_idea
@@ -192,7 +229,7 @@ def run_once(slot: str, topic: str | None, upload: bool, privacy: str, category:
                            "새 시청자 유입이 목표: 집사들이 유튜브에서 실제로 많이 검색하는 궁금증 "
                            "(고양이 새벽 우다다 · 꾹꾹이 · 골골송 · 구토 · 사료 고르기 · 합사 · 중성화 · 위험한 음식 등)과 바로 연결되는 주제로. "
                            "이미 다룬 소재라면 같은 말 반복 말고 아직 안 다룬 상황 · 각도로",
-                           [t for h in history for t in (h.get("topic"), h.get("title")) if t])
+                           [t for h in history for t in (h.get("topic"), h.get("title")) if t], top_titles(history))
     print(f"▶ [{slot}/{category}] 주제: {topic}")
     report("plan", f"주제 확정: {topic}", "gemini", topic=topic)
     report("script", "카피 쓰기 시작합니다 ✍️", "gemini", stage="script")

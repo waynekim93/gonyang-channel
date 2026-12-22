@@ -23,7 +23,7 @@ KST = timezone(timedelta(hours=9))
 HISTORY = Path(__file__).resolve().parent / "history.json"
 MAX_LOG = 150
 LABELS = {"behavior": "행동·속마음", "health": "건강·이상신호", "food": "사료·간식", "care": "초보집사·돌봄",
-          "breed": "품종·성격", "danger": "위험한 것·안전", "trivia": "고양이 잡학", "jipsa": "집사의 세계"}
+          "breed": "품종·성격", "danger": "위험한 것·안전", "trivia": "고양이 잡학", "jipsa": "집사의 세계", "quiz": "냥이 퀴즈"}
 DEPTS = ("idea", "plan", "script", "review", "voice", "footage", "edit", "publish")
 _state = None
 
