@@ -189,8 +189,9 @@ def run_once(slot: str, topic: str | None, upload: bool, privacy: str, category:
         report("plan", "기획 회의 시작! 지난 영상이랑 안 겹치게 고를게요", "gemini")
         topic = pick_topic(PROFILE, f"{SLOTS[slot][0]}\n이번 카테고리: {cat_desc}\n"
                            "새 시청자 유입이 목표: 집사들이 유튜브에서 실제로 많이 검색하는 궁금증 "
-                           "(고양이 새벽 우다다 · 꾹꾹이 · 골골송 · 구토 · 사료 고르기 · 합사 · 중성화 · 위험한 음식 등)과 바로 연결되는 주제로",
-                           [h["topic"] for h in history])
+                           "(고양이 새벽 우다다 · 꾹꾹이 · 골골송 · 구토 · 사료 고르기 · 합사 · 중성화 · 위험한 음식 등)과 바로 연결되는 주제로. "
+                           "이미 다룬 소재라면 같은 말 반복 말고 아직 안 다룬 상황 · 각도로",
+                           [t for h in history for t in (h.get("topic"), h.get("title")) if t])
     print(f"▶ [{slot}/{category}] 주제: {topic}")
     report("plan", f"주제 확정: {topic}", "gemini", topic=topic)
     report("script", "카피 쓰기 시작합니다 ✍️", "gemini", stage="script")
