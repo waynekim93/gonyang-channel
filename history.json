@@ -2423,5 +2423,43 @@
    "pixabay:187889",
    "pixabay:129989"
   ]
+ },
+ {
+  "date": "2026-12-23T16:18+09:00",
+  "slot": "noon",
+  "category": "behavior",
+  "topic": "아무것도 없는 벽이나 천장을 뚫어지게 쳐다보는 고양이, 귀신을 보는 걸까? (오해와 진실)",
+  "title": "고양이가 허공을 쳐다보는 진짜 이유",
+  "file": "20261223_1618_noon_고양이가_허공을_쳐다보는_진짜_이유.mp4",
+  "video_id": "sLSl5e63hKM",
+  "cta": "subscribe",
+  "publish_at": "2026-12-24T12:00:00+09:00",
+  "clips": [
+   "pixabay:184264",
+   "pixabay:348222",
+   "pixabay:348511",
+   "pixabay:187893",
+   "pixabay:141632"
+  ]
+ },
+ {
+  "date": "2026-12-23T16:28+09:00",
+  "slot": "evening",
+  "category": "trivia",
+  "topic": "고양이가 캣닙에 온몸을 비비는 게 단순히 기분 좋아서가 아닌 '모기 퇴치' 때문이라는 놀라운 반전 과학 (오해와 진실)",
+  "title": "고양이 캣닙 비비는 진짜 이유",
+  "file": "20261223_1628_evening_고양이_캣닙_비비는_진짜_이유.mp4",
+  "video_id": "NCSVDx0ts0A",
+  "cta": "debate",
+  "publish_at": "2026-12-24T18:00:00+09:00",
+  "clips": [
+   "pixabay:362886",
+   "pixabay:261607",
+   "pixabay:375843",
+   "pixabay:299299",
+   "pixabay:304818",
+   "pixabay:206716",
+   "pixabay:210509"
+  ]
  }
 ]
