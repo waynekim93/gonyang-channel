@@ -2480,5 +2480,45 @@
    "pixabay:187903",
    "pixabay:187919"
   ]
+ },
+ {
+  "date": "2026-12-24T16:26+09:00",
+  "slot": "noon",
+  "category": "quiz",
+  "topic": "고양이 수염이 빠졌을 때 버리면 절대 안 되는 의외의 반전 이유",
+  "title": "고양이 수염이 빠졌을 때 버리면 안 되는 이유",
+  "file": "20261224_1626_noon_고양이_수염이_빠졌을_때_버리면_안_되는_이유.mp4",
+  "video_id": "JYczATxKoIU",
+  "cta": "comment",
+  "publish_at": "2026-12-25T12:00:00+09:00",
+  "clips": [
+   "pixabay:107375",
+   "pixabay:27038",
+   "pixabay:173207",
+   "pixabay:345853",
+   "pixabay:210508",
+   "pixabay:170617",
+   "pixabay:187897"
+  ]
+ },
+ {
+  "date": "2026-12-24T16:42+09:00",
+  "slot": "evening",
+  "category": "behavior",
+  "topic": "집사한테 혼나거나 눈 마주칠 때 뜬금없이 '하품'을 쩍쩍 하는 고양이의 반전 속마음 (오해와 진실)",
+  "title": "고양이 하품하는 진짜 이유",
+  "file": "20261224_1642_evening_고양이_하품하는_진짜_이유.mp4",
+  "video_id": "8HLXKJvAGfw",
+  "cta": "debate",
+  "publish_at": "2026-12-25T18:00:00+09:00",
+  "clips": [
+   "pixabay:176597",
+   "pixabay:202831",
+   "pixabay:125768",
+   "pixabay:361355",
+   "pixabay:210517",
+   "pixabay:377834",
+   "pixabay:206711"
+  ]
  }
 ]
