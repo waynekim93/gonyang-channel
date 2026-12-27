@@ -2658,5 +2658,42 @@
    "pixabay:272622",
    "pixabay:348514"
   ]
+ },
+ {
+  "date": "2026-12-27T16:15+09:00",
+  "slot": "noon",
+  "category": "behavior",
+  "topic": "외출했다 돌아온 집사를 보자마자 스크래처로 달려가 미친 듯이 긁어대는 고양이의 의외의 진짜 속마음",
+  "title": "고양이가 외출 후 스크래처를 긁는 진짜 이유",
+  "file": "20261227_1615_noon_고양이가_외출_후_스크래처를_긁는_진짜_이유.mp4",
+  "video_id": "1gm4S9bkwoI",
+  "cta": "subscribe_fun",
+  "publish_at": "2026-12-28T12:00:00+09:00",
+  "clips": [
+   "pixabay:134342",
+   "pixabay:206715",
+   "pixabay:224029",
+   "pixabay:140768",
+   "pixabay:158446"
+  ]
+ },
+ {
+  "date": "2026-12-27T16:29+09:00",
+  "slot": "evening",
+  "category": "quiz",
+  "topic": "[고양이 상식 퀴즈] 고양이 배에는 '배꼽'이 있을까, 없을까? 집사 90%가 헷갈리는 반전 정답",
+  "title": "고양이는 배에 배꼽이 있을까?",
+  "file": "20261227_1629_evening_고양이는_배에_배꼽이_있을까.mp4",
+  "video_id": "20gE2Z0zA_0",
+  "cta": "none",
+  "publish_at": "2026-12-28T18:00:00+09:00",
+  "clips": [
+   "pixabay:95541",
+   "pixabay:260397",
+   "pixabay:384260",
+   "pixabay:100537",
+   "pixabay:170617",
+   "pixabay:109139"
+  ]
  }
 ]
