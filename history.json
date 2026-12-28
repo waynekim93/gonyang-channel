@@ -2756,5 +2756,24 @@
    "pixabay:165490",
    "pixabay:67977"
   ]
+ },
+ {
+  "date": "2026-12-29T08:25+09:00",
+  "slot": "late",
+  "category": "quiz",
+  "topic": "[상식 퀴즈] 고양이는 사람보다 '뼈 개수'가 많을까, 적을까? 집사 90%가 틀리는 반전 정답",
+  "title": "고양이는 사람보다 뼈가 많을까",
+  "file": "20261229_0825_late_고양이는_사람보다_뼈가_많을까.mp4",
+  "video_id": "dR4ENdLAZac",
+  "cta": "none",
+  "publish_at": "2026-12-29T22:00:00+09:00",
+  "clips": [
+   "pixabay:397838",
+   "pixabay:397488",
+   "pixabay:387438",
+   "pixabay:195704",
+   "pixabay:397468",
+   "pixabay:95541"
+  ]
  }
 ]
