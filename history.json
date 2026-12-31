@@ -2893,5 +2893,44 @@
    "pixabay:387485",
    "pixabay:395608"
   ]
+ },
+ {
+  "date": "2026-12-31T16:59+09:00",
+  "slot": "noon",
+  "category": "breed",
+  "topic": "[오해와 진실] 푸른 눈을 가진 순백의 '흰 고양이'는 귀가 안 들린다? 집사 90%가 깜짝 놀라는 유전적 진실",
+  "title": "흰 고양이가 귀가 안 들리는 진짜 이유",
+  "file": "20261231_1659_noon_흰_고양이가_귀가_안_들리는_진짜_이유.mp4",
+  "video_id": "RjYbWAwLXGU",
+  "cta": "none",
+  "publish_at": "2027-01-01T12:00:00+09:00",
+  "clips": [
+   "pixabay:126680",
+   "pixabay:187562",
+   "pixabay:313048",
+   "pixabay:111240",
+   "pixabay:271207",
+   "pixabay:384113"
+  ]
+ },
+ {
+  "date": "2026-12-31T17:09+09:00",
+  "slot": "evening",
+  "category": "care",
+  "topic": "[A vs B 비교] 고양이 화장실 모래 두께, 얇게 3cm vs 넉넉하게 7cm? 초보 집사가 모래 아끼려다 고양이 스트레스 폭발하는 결정적 이유",
+  "title": "고양이 화장실 모래 두께 3cm가 고양이를 괴롭히는 이유",
+  "file": "20261231_1709_evening_고양이_화장실_모래_두께_3cm가_고양이를_괴롭히는_이유.mp4",
+  "video_id": "pgQMUpLc2Tc",
+  "cta": "subscribe",
+  "publish_at": "2027-01-01T18:00:00+09:00",
+  "clips": [
+   "pixabay:384095",
+   "pixabay:321179",
+   "pixabay:49981",
+   "pixabay:385824",
+   "pixabay:37131",
+   "pixabay:385818",
+   "pixabay:396851"
+  ]
  }
 ]
