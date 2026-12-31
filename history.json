@@ -2932,5 +2932,25 @@
    "pixabay:385818",
    "pixabay:396851"
   ]
+ },
+ {
+  "date": "2027-01-01T05:32+09:00",
+  "slot": "late",
+  "category": "quiz",
+  "topic": "[상식 퀴즈] 고양이 앞발과 뒷발의 '발가락 개수'는 서로 같을까, 다를까? 집사 90%가 몰라 젤리 만져보러 가는 반전 정답",
+  "title": "고양이 앞발 뒷발 발가락 수는 같을까?",
+  "file": "20270101_0532_late_고양이_앞발_뒷발_발가락_수는_같을까.mp4",
+  "video_id": "GPAZEG1w1U8",
+  "cta": "subscribe_fun",
+  "publish_at": "2027-01-01T22:00:00+09:00",
+  "clips": [
+   "pixabay:29982",
+   "pixabay:264353",
+   "pixabay:258277",
+   "pixabay:111138",
+   "pixabay:352168",
+   "pixabay:330163",
+   "pixabay:10816"
+  ]
  }
 ]
