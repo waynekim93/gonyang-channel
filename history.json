@@ -2972,5 +2972,26 @@
    "pixabay:536",
    "pixabay:237643"
   ]
+ },
+ {
+  "date": "2027-01-01T17:12+09:00",
+  "slot": "evening",
+  "category": "quiz",
+  "topic": "[상식 퀴즈] 수컷 고양이 배에도 '젖꼭지'가 있을까, 없을까? 만져보고 깜짝 놀라는 집사들의 반전 정답",
+  "title": "고양이는 수컷도 젖꼭지가 있을까요?",
+  "file": "20270101_1712_evening_고양이는_수컷도_젖꼭지가_있을까요.mp4",
+  "video_id": "C2c_7P3ZF9I",
+  "cta": "debate",
+  "publish_at": "2027-01-02T18:00:00+09:00",
+  "clips": [
+   "pixabay:180693",
+   "pixabay:147898",
+   "pixabay:379785",
+   "pixabay:134761",
+   "pixabay:264355",
+   "pixabay:122327",
+   "pixabay:287510",
+   "pixabay:3681"
+  ]
  }
 ]
