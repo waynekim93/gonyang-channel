@@ -3033,5 +3033,24 @@
    "pixabay:378360",
    "pixabay:130139"
   ]
+ },
+ {
+  "date": "2027-01-02T16:45+09:00",
+  "slot": "evening",
+  "category": "trivia",
+  "topic": "[상식 퀴즈] 머리만 들어가면 좁은 틈도 쏙 통과하는 고양이! 사람에겐 있지만 고양이에겐 없는 '이 뼈'의 반전 비밀",
+  "title": "고양이가 좁은 틈을 통과하는 비밀",
+  "file": "20270102_1645_evening_고양이가_좁은_틈을_통과하는_비밀.mp4",
+  "video_id": "3xH-CPcIlwY",
+  "cta": "debate",
+  "publish_at": "2027-01-03T18:00:00+09:00",
+  "clips": [
+   "pixabay:395302",
+   "pixabay:161045",
+   "pixabay:367347",
+   "pixabay:351298",
+   "pixabay:317603",
+   "pixabay:398447"
+  ]
  }
 ]
